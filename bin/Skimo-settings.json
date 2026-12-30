@@ -1,0 +1,583 @@
+{
+  "settings" : [ {
+    "group" : {
+      "id" : "colors",
+      "title" : "ColorGroupTitle",
+      "description" : null,
+      "enableWhenTrue" : null,
+      "entries" : [ {
+        "key" : "layout-color",
+        "valueType" : "number",
+        "defaultValue" : 5592405,
+        "configTitle" : "LayoutColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "timer-color",
+        "valueType" : "number",
+        "defaultValue" : 43775,
+        "configTitle" : "TimerColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "ascent-color",
+        "valueType" : "number",
+        "defaultValue" : 43775,
+        "configTitle" : "AscentColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "background-color",
+        "valueType" : "number",
+        "defaultValue" : 0,
+        "configTitle" : "BgColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "pace_vspeed-color",
+        "valueType" : "number",
+        "defaultValue" : 16777215,
+        "configTitle" : "PaceColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "time-color",
+        "valueType" : "number",
+        "defaultValue" : 16777215,
+        "configTitle" : "TimeColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "distance-color",
+        "valueType" : "number",
+        "defaultValue" : 16777215,
+        "configTitle" : "DistanceColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "descent-color",
+        "valueType" : "number",
+        "defaultValue" : 16777215,
+        "configTitle" : "DescentColorTitle",
+        "configPrompt" : "LayoutColorPrompt",
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      }, {
+        "key" : "pos-color",
+        "valueType" : "number",
+        "defaultValue" : 5592405,
+        "configTitle" : "PosColorTitle",
+        "configPrompt" : null,
+        "configType" : "list",
+        "configError" : null,
+        "configHelpUrl" : null,
+        "configReadonly" : false,
+        "configRequired" : false,
+        "configOptions" : [ {
+          "display" : "ColorWhite",
+          "value" : 16777215
+        }, {
+          "display" : "ColorLtGray",
+          "value" : 11184810
+        }, {
+          "display" : "ColorDkGray",
+          "value" : 5592405
+        }, {
+          "display" : "ColorBlack",
+          "value" : 0
+        }, {
+          "display" : "ColorRed",
+          "value" : 16711680
+        }, {
+          "display" : "ColorDkRed",
+          "value" : 11141120
+        }, {
+          "display" : "ColorOrange",
+          "value" : 16733440
+        }, {
+          "display" : "ColorYellow",
+          "value" : 16755200
+        }, {
+          "display" : "ColorGreen",
+          "value" : 65280
+        }, {
+          "display" : "ColorDkGreen",
+          "value" : 43520
+        }, {
+          "display" : "ColorBlue",
+          "value" : 43775
+        }, {
+          "display" : "ColorDkBlue",
+          "value" : 255
+        }, {
+          "display" : "ColorPurple",
+          "value" : 11141375
+        }, {
+          "display" : "ColorPink",
+          "value" : 16711935
+        }, {
+          "display" : "ColorTransparent",
+          "value" : -1
+        } ],
+        "configMin" : null,
+        "configMax" : null,
+        "configMaxLength" : null
+      } ]
+    }
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "ColorLtGray" : "Light Gray",
+      "ColorBlue" : "Blue",
+      "TimerColorTitle" : "Timer Color",
+      "ColorDkGreen" : "Dark Green",
+      "ColorYellow" : "Yellow",
+      "AppName" : "LetsGoSkimo",
+      "PosColorTitle" : "Position Color",
+      "LayoutColorPrompt" : "insert the color",
+      "ColorRed" : "Red",
+      "DescentColorTitle" : "Descent Color",
+      "AscentColorTitle" : "Ascent Color",
+      "DistanceColorTitle" : "Distance Color",
+      "BgColorTitle" : "Background Color",
+      "ColorPink" : "Pink",
+      "ColorWhite" : "White",
+      "ColorGreen" : "Green",
+      "ColorTransparent" : "Transparent",
+      "ColorGroupTitle" : "Colors",
+      "ColorDkBlue" : "Dark Blue",
+      "ColorDkGray" : "Dark Gray",
+      "LayoutColorTitle" : "Layout Color",
+      "ColorBlack" : "Black",
+      "ColorDkRed" : "Dark Red",
+      "ColorOrange" : "Orange",
+      "TimeColorTitle" : "Info Color",
+      "PaceColorTitle" : "Pace Color",
+      "ColorPurple" : "Purple"
+    }
+  }
+}

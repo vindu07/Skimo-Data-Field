@@ -1,0 +1,37 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">LetsGoSkimo</string>
+    
+    <!--TITLES-->
+    <string id="LayoutColorTitle">Layout Color</string>
+    <string id="TimerColorTitle">Timer Color</string>
+    <string id="AscentColorTitle">Ascent Color</string>
+    <string id="BgColorTitle">Background Color</string>
+    <string id="PaceColorTitle">Pace Color</string>
+    <string id="TimeColorTitle">Info Color</string>
+    <string id="DistanceColorTitle">Distance Color</string>
+    <string id="DescentColorTitle">Descent Color</string>
+    <string id="PosColorTitle">Position Color</string>
+
+    <string id="ColorGroupTitle">Colors</string>
+
+    <!--PROMPTS-->
+    <string id="LayoutColorPrompt">insert the color</string>
+
+    <!--COLOURS-->
+    <string id="ColorWhite">White</string>
+    <string id="ColorLtGray">Light Gray</string>
+    <string id="ColorDkGray">Dark Gray</string>
+    <string id="ColorBlack">Black</string>
+    <string id="ColorRed">Red</string>
+    <string id="ColorDkRed">Dark Red</string>
+    <string id="ColorOrange">Orange</string>
+    <string id="ColorYellow">Yellow</string>
+    <string id="ColorGreen">Green</string>
+    <string id="ColorDkGreen">Dark Green</string>
+    <string id="ColorBlue">Blue</string>
+    <string id="ColorDkBlue">Dark Blue</string>
+    <string id="ColorPurple">Purple</string>
+    <string id="ColorPink">Pink</string>
+    <string id="ColorTransparent">Transparent</string>
+
+</strings>

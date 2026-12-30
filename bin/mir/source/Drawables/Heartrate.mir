@@ -1,0 +1,912 @@
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+import Toybox.Application;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Activity,5,14,22]; ]
+import Toybox.Activity;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [UserProfile,6,14,25]; ]
+import Toybox.UserProfile;
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 8; @symbol_classdef = [Heartrate,8,6,15]; @symbol_extends<0> = [WatchUi,8,24,31]; @symbol_extends<1> = [Drawable,8,32,40]; ]
+class Heartrate extends WatchUi.Drawable {
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 8; ]
+    <init> {
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 10 15 ]
+        symbol [ UserProfile %tmp.1 10 37 48 ];
+        %tmp.1 = getm $.Toybox.UserProfile;
+        symbol [ getHeartRateZones %tmp.2 10 49 66 ];
+        %tmp.2 = getv function %tmp.1 :getHeartRateZones;
+        symbol [ UserProfile %tmp.3 10 67 78 ];
+        %tmp.3 = getm $.Toybox.UserProfile;
+        symbol [ getCurrentSport %tmp.4 10 79 94 ];
+        %tmp.4 = getv function %tmp.3 :getCurrentSport;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        %tmp.6 = invoke %tmp.1 %tmp.2(%tmp.5);
+        putv self :heartZones %tmp.6;
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 10; @position = 15; @symbol_vardef = [heartZones,10,15,25]; @symbol_type<0> = [Array,10,29,34]; ]
+    protected
+    var heartZones as Array;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 12; @position = 15; @symbol_vardef = [zone1,12,15,20]; @symbol_type<0> = [Numeric,12,24,31]; ]
+    protected
+    var zone1 as Numeric = 90;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 13; @position = 15; @symbol_vardef = [zone2,13,15,20]; @symbol_type<0> = [Numeric,13,24,31]; ]
+    protected
+    var zone2 as Numeric = 120;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 14; @position = 15; @symbol_vardef = [zone3,14,15,20]; @symbol_type<0> = [Numeric,14,24,31]; ]
+    protected
+    var zone3 as Numeric = 150;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 15; @position = 15; @symbol_vardef = [zone4,15,15,20]; @symbol_type<0> = [Numeric,15,24,31]; ]
+    protected
+    var zone4 as Numeric = 180;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 17; @position = 15; @symbol_vardef = [mColorZone,17,15,25]; @symbol_type<0> = [ColorValue,17,30,40]; @symbol_type<1> = [String,17,42,48]; ]
+    protected
+    var mColorZone as [ColorValue, String];
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 18; @position = 15; @symbol_vardef = [mX,18,15,17]; @symbol_type<0> = [Numeric,18,21,28]; ]
+    protected
+    var mX as Numeric;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 19; @position = 15; @symbol_vardef = [mY,19,15,17]; @symbol_type<0> = [Numeric,19,21,28]; ]
+    protected
+    var mY as Numeric;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 20; @position = 15; @symbol_vardef = [mInRadius,20,15,24]; @symbol_type<0> = [Numeric,20,28,35]; ]
+    protected
+    var mInRadius as Numeric;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 21; @position = 15; @symbol_vardef = [mOutRadius,21,15,25]; @symbol_type<0> = [Numeric,21,29,36]; ]
+    protected
+    var mOutRadius as Numeric;
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 23; @symbol_functiondef = [initialize,23,13,23]; @symbol_param<0> = [params,23,24,30]; @symbol_param<0>_type<0> = [Dictionary,23,34,44]; ]
+    function initialize(params as Dictionary) as Void {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_23_46_41_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 24 8 ]
+        %tmp.1 = lgetv %params;
+        symbol [ params %tmp.1 24 8 14 ];
+        %tmp.2 = "Heartrate";
+        %tmp.4 = const :identifier;
+        symbol [ identifier %tmp.4 24 16 26 const ];
+        aputv %tmp.1 %tmp.4 %tmp.2;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 25 8 ]
+        symbol [ Drawable %tmp.6 25 8 16 ];
+        %tmp.6 = getv ? :Drawable;
+        symbol [ initialize %tmp.7 25 17 27 ];
+        %tmp.7 = getv function %tmp.6 :initialize;
+        %tmp.8 = lgetv %params;
+        symbol [ params %tmp.8 25 28 34 ];
+        invoke %tmp.6 %tmp.7(%tmp.8);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 27 8 ]
+        %tmp.9 = newa 2;
+        symbol [ Graphics %tmp.10 27 22 30 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.11 27 31 42 ];
+        %tmp.11 = getv %tmp.10 :COLOR_WHITE;
+        %tmp.12 = dup %tmp.9;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = "";
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        symbol [ mColorZone ? 27 8 18 ];
+        putv self :mColorZone %tmp.16;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 28 8 ]
+        %tmp.17 = lgetv %params;
+        symbol [ params %tmp.17 28 13 19 ];
+        %tmp.19 = const :x;
+        symbol [ x %tmp.19 28 21 22 const ];
+        %tmp.20 = agetv %tmp.17 %tmp.19;
+        %tmp.21 = as %tmp.20 Numeric;
+        symbol [ Numeric %tmp.21 28 27 34 ];
+        symbol [ mX ? 28 8 10 ];
+        putv self :mX %tmp.21;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 29 8 ]
+        %tmp.22 = lgetv %params;
+        symbol [ params %tmp.22 29 13 19 ];
+        %tmp.24 = const :y;
+        symbol [ y %tmp.24 29 21 22 const ];
+        %tmp.25 = agetv %tmp.22 %tmp.24;
+        %tmp.26 = as %tmp.25 Numeric;
+        symbol [ Numeric %tmp.26 29 27 34 ];
+        symbol [ mY ? 29 8 10 ];
+        putv self :mY %tmp.26;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 30 8 ]
+        %tmp.27 = lgetv %params;
+        symbol [ params %tmp.27 30 20 26 ];
+        %tmp.29 = const :inRadius;
+        symbol [ inRadius %tmp.29 30 28 36 const ];
+        %tmp.30 = agetv %tmp.27 %tmp.29;
+        %tmp.31 = as %tmp.30 Numeric;
+        symbol [ Numeric %tmp.31 30 41 48 ];
+        symbol [ mInRadius ? 30 8 17 ];
+        putv self :mInRadius %tmp.31;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 31 8 ]
+        %tmp.32 = lgetv %params;
+        symbol [ params %tmp.32 31 21 27 ];
+        %tmp.34 = const :outRadius;
+        symbol [ outRadius %tmp.34 31 29 38 const ];
+        %tmp.35 = agetv %tmp.32 %tmp.34;
+        %tmp.36 = as %tmp.35 Numeric;
+        symbol [ Numeric %tmp.36 31 43 50 ];
+        symbol [ mOutRadius ? 31 8 18 ];
+        putv self :mOutRadius %tmp.36;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 33 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_8_38_8_if_stmt:
+        symbol [ heartZones %tmp.38 33 11 21 ];
+        %tmp.38 = getv ? :heartZones;
+        %tmp.39 = null;
+        %tmp.40 = ne %tmp.38 %tmp.39;
+        bf %tmp.40 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_8_38_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_8_38_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_30_38_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 34 12 ]
+        symbol [ heartZones %tmp.42 34 20 30 ];
+        %tmp.42 = getv ? :heartZones;
+        %tmp.43 = as %tmp.42 { (!Null) };
+        %tmp.44 = 2;
+        %tmp.45 = agetv %tmp.43 %tmp.44;
+        symbol [ zone1 ? 34 12 17 ];
+        putv self :zone1 %tmp.45;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 35 12 ]
+        symbol [ heartZones %tmp.47 35 20 30 ];
+        %tmp.47 = getv ? :heartZones;
+        %tmp.48 = as %tmp.47 { (!Null) };
+        %tmp.49 = 3;
+        %tmp.50 = agetv %tmp.48 %tmp.49;
+        symbol [ zone2 ? 35 12 17 ];
+        putv self :zone2 %tmp.50;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 36 12 ]
+        symbol [ heartZones %tmp.52 36 20 30 ];
+        %tmp.52 = getv ? :heartZones;
+        %tmp.53 = as %tmp.52 { (!Null) };
+        %tmp.54 = 4;
+        %tmp.55 = agetv %tmp.53 %tmp.54;
+        symbol [ zone3 ? 36 12 17 ];
+        putv self :zone3 %tmp.55;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 37 12 ]
+        symbol [ heartZones %tmp.57 37 20 30 ];
+        %tmp.57 = getv ? :heartZones;
+        %tmp.58 = as %tmp.57 { (!Null) };
+        %tmp.59 = 5;
+        %tmp.60 = agetv %tmp.58 %tmp.59;
+        symbol [ zone4 ? 37 12 17 ];
+        putv self :zone4 %tmp.60;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_30_38_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_8_38_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_33_8_38_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 40 8 ]
+        %tmp.61 = self;
+        symbol [ self %tmp.61 40 8 12 ];
+        symbol [ getSettings %tmp.62 40 13 24 ];
+        %tmp.62 = getv function %tmp.61 :getSettings;
+        invoke %tmp.61 %tmp.62();
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_23_46_41_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 44; @symbol_functiondef = [getHr,44,13,18]; @symbol_return<0> = [Number,44,24,30]; ]
+    function getHr() as Number {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_44_31_50_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 45 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_44_31_50_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_44_31_50_4_stop" ]
+        %rate.1 = local;
+        symbol [ rate %rate.1 45 12 16 ];
+        symbol [ Activity %tmp.1 45 19 27 ];
+        %tmp.1 = getm $.Toybox.Activity;
+        symbol [ getActivityInfo %tmp.2 45 28 43 ];
+        %tmp.2 = getv function %tmp.1 :getActivityInfo;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ currentHeartRate %tmp.4 45 46 62 ];
+        %tmp.4 = getv %tmp.3 :currentHeartRate;
+        lputv %rate.1 %tmp.4;
+        symbol [ rate %rate.1 45 12 16 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 46 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_stmt:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_11_46_46_begin:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_11_46_34_begin:
+        %tmp.5 = lgetv %rate.1;
+        symbol [ rate %tmp.5 46 11 15 ];
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        bf %tmp.7 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_27_46_34_true:
+        %tmp.8 = lgetv %rate.1;
+        symbol [ rate %tmp.8 46 27 31 ];
+        %tmp.9 = as %tmp.8 { (!Null) };
+        %tmp.10 = 0;
+        %tmp.11 = gt %tmp.9 %tmp.10;
+        push %tmp.11;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_27_46_34_end:
+        %tmp.12 = phi [%tmp.7 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_11_46_34_begin] [%tmp.11 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_27_46_34_true] [%tmp.12 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_27_46_34_end];
+        bf %tmp.12 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_39_46_46_true:
+        %tmp.13 = lgetv %rate.1;
+        symbol [ rate %tmp.13 46 39 43 ];
+        %tmp.14 = as %tmp.13 { (!Null) };
+        %tmp.15 = 220;
+        %tmp.16 = lt %tmp.14 %tmp.15;
+        push %tmp.16;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_39_46_46_end:
+        %tmp.17 = phi [%tmp.12 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_11_46_46_begin] [%tmp.16 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_39_46_46_true] [%tmp.17 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_39_46_46_end];
+        bf %tmp.17 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_50_48_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 47 12 ]
+        %tmp.18 = lgetv %rate.1;
+        symbol [ rate %tmp.18 47 19 23 ];
+        %tmp.19 = as %tmp.18 { (!Null) };
+        ret %tmp.19;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_50_48_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_46_8_48_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 49 8 ]
+        %tmp.20 = -1;
+        ret %tmp.20;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_44_31_50_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 53; @symbol_functiondef = [getColorAndZone,53,13,28]; @symbol_param<0> = [hr,53,29,31]; @symbol_param<0>_type<0> = [Number,53,35,41]; @symbol_return<0> = [ColorValue,53,47,57]; @symbol_return<1> = [String,53,59,65]; ]
+    function getColorAndZone(hr as Number) as [ColorValue, String] {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 55 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_8_57_8_if_stmt:
+        %tmp.1 = lgetv %hr;
+        symbol [ hr %tmp.1 55 11 13 ];
+        %tmp.2 = -1;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_8_57_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_8_57_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_20_57_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 56 12 ]
+        %tmp.4 = newa 2;
+        symbol [ Graphics %tmp.5 56 20 28 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.6 56 29 40 ];
+        %tmp.6 = getv %tmp.5 :COLOR_WHITE;
+        %tmp.7 = dup %tmp.4;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        %tmp.9 = "";
+        %tmp.10 = dup %tmp.8;
+        %tmp.11 = aputv %tmp.10 1 %tmp.9;
+        ret %tmp.11;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_20_57_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_8_57_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_55_8_57_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 59 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_stop" ]
+        %color.1 = local;
+        symbol [ color %color.1 59 12 17 ];
+        symbol [ Graphics %tmp.12 59 20 28 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.13 59 29 38 ];
+        %tmp.13 = getv %tmp.12 :COLOR_RED;
+        lputv %color.1 %tmp.13;
+        symbol [ color %color.1 59 12 17 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 60 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_stop" ]
+        %zone.2 = local;
+        symbol [ zone %zone.2 60 12 16 ];
+        %tmp.14 = "L5";
+        lputv %zone.2 %tmp.14;
+        symbol [ zone %zone.2 60 12 16 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 62 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_stmt:
+        %tmp.15 = lgetv %hr;
+        symbol [ hr %tmp.15 62 11 13 ];
+        symbol [ zone1 %tmp.17 62 16 21 ];
+        %tmp.17 = getv ? :zone1;
+        %tmp.18 = lt %tmp.15 %tmp.17;
+        bf %tmp.18 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_false;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_22_65_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 63 12 ]
+        symbol [ Graphics %tmp.19 63 20 28 ];
+        %tmp.19 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.20 63 29 42 ];
+        %tmp.20 = getv %tmp.19 :COLOR_DK_GRAY;
+        lputv %color.1 %tmp.20;
+        symbol [ color %color.1 63 12 17 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 64 12 ]
+        %tmp.21 = "L1";
+        lputv %zone.2 %tmp.21;
+        symbol [ zone %zone.2 64 12 16 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_22_65_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_false:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 66 13 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_stmt:
+        %tmp.22 = lgetv %hr;
+        symbol [ hr %tmp.22 66 16 18 ];
+        symbol [ zone2 %tmp.24 66 21 26 ];
+        %tmp.24 = getv ? :zone2;
+        %tmp.25 = lt %tmp.22 %tmp.24;
+        bf %tmp.25 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_false;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_27_69_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 67 12 ]
+        symbol [ Graphics %tmp.26 67 20 28 ];
+        %tmp.26 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.27 67 29 39 ];
+        %tmp.27 = getv %tmp.26 :COLOR_BLUE;
+        lputv %color.1 %tmp.27;
+        symbol [ color %color.1 67 12 17 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 68 12 ]
+        %tmp.28 = "L2";
+        lputv %zone.2 %tmp.28;
+        symbol [ zone %zone.2 68 12 16 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_27_69_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_false:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 70 13 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_stmt:
+        %tmp.29 = lgetv %hr;
+        symbol [ hr %tmp.29 70 16 18 ];
+        symbol [ zone3 %tmp.31 70 21 26 ];
+        %tmp.31 = getv ? :zone3;
+        %tmp.32 = lt %tmp.29 %tmp.31;
+        bf %tmp.32 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_false;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_27_73_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 71 12 ]
+        symbol [ Graphics %tmp.33 71 20 28 ];
+        %tmp.33 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.34 71 29 40 ];
+        %tmp.34 = getv %tmp.33 :COLOR_GREEN;
+        lputv %color.1 %tmp.34;
+        symbol [ color %color.1 71 12 17 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 72 12 ]
+        %tmp.35 = "L3";
+        lputv %zone.2 %tmp.35;
+        symbol [ zone %zone.2 72 12 16 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_27_73_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_false:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 74 13 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_13_77_8_if_stmt:
+        %tmp.36 = lgetv %hr;
+        symbol [ hr %tmp.36 74 16 18 ];
+        symbol [ zone4 %tmp.38 74 21 26 ];
+        %tmp.38 = getv ? :zone4;
+        %tmp.39 = lt %tmp.36 %tmp.38;
+        bf %tmp.39 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_13_77_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_13_77_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_27_77_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 75 12 ]
+        symbol [ Graphics %tmp.40 75 20 28 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.41 75 29 41 ];
+        %tmp.41 = getv %tmp.40 :COLOR_YELLOW;
+        lputv %color.1 %tmp.41;
+        symbol [ color %color.1 75 12 17 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 76 12 ]
+        %tmp.42 = "L4";
+        lputv %zone.2 %tmp.42;
+        symbol [ zone %zone.2 76 12 16 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_27_77_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_13_77_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_74_13_77_8_if_end:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_70_13_77_8_if_end:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_66_13_77_8_if_end:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_62_8_77_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 79 8 ]
+        %tmp.43 = newa 2;
+        %tmp.44 = lgetv %color.1;
+        symbol [ color %tmp.44 79 16 21 ];
+        %tmp.45 = dup %tmp.43;
+        %tmp.46 = aputv %tmp.45 0 %tmp.44;
+        %tmp.47 = lgetv %zone.2;
+        symbol [ zone %tmp.47 79 23 27 ];
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        ret %tmp.49;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_53_67_80_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 82; @symbol_functiondef = [draw,82,13,17]; @symbol_param<0> = [dc,82,18,20]; @symbol_param<0>_type<0> = [Dc,82,24,26]; ]
+    function draw(dc as Dc) as Void {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 84 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_8_86_8_if_stmt:
+        symbol [ SETTINGSCHANGED %tmp.2 84 11 26 ];
+        %tmp.2 = getv ? :SETTINGSCHANGED;
+        bf %tmp.2 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_8_86_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_8_86_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_27_86_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 85 12 ]
+        %tmp.3 = self;
+        symbol [ self %tmp.3 85 12 16 ];
+        symbol [ getSettings %tmp.4 85 17 28 ];
+        %tmp.4 = getv function %tmp.3 :getSettings;
+        invoke %tmp.3 %tmp.4();
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_27_86_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_8_86_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_84_8_86_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 88 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_stop" ]
+        %hr.1 = local;
+        symbol [ hr %hr.1 88 12 14 ];
+        %tmp.5 = self;
+        symbol [ self %tmp.5 88 17 21 ];
+        symbol [ getHr %tmp.6 88 22 27 ];
+        %tmp.6 = getv function %tmp.5 :getHr;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %hr.1 %tmp.7;
+        symbol [ hr %hr.1 88 12 14 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 89 8 ]
+        %tmp.8 = self;
+        symbol [ self %tmp.8 89 21 25 ];
+        symbol [ getColorAndZone %tmp.9 89 26 41 ];
+        %tmp.9 = getv function %tmp.8 :getColorAndZone;
+        %tmp.10 = lgetv %hr.1;
+        symbol [ hr %tmp.10 89 42 44 ];
+        %tmp.11 = invoke %tmp.8 %tmp.9(%tmp.10);
+        symbol [ mColorZone ? 89 8 18 ];
+        putv self :mColorZone %tmp.11;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 90 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_stop" ]
+        %offset.2 = local;
+        symbol [ offset %offset.2 90 12 18 ];
+        %tmp.12 = .001;
+        lputv %offset.2 %tmp.12;
+        symbol [ offset %offset.2 90 12 18 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 91 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_stop" ]
+        %text.3 = local;
+        symbol [ text %text.3 91 12 16 ];
+        %tmp.13 = "--";
+        lputv %text.3 %tmp.13;
+        symbol [ text %text.3 91 12 16 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 92 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_8_95_8_if_stmt:
+        %tmp.14 = lgetv %hr.1;
+        symbol [ hr %tmp.14 92 11 13 ];
+        %tmp.15 = -1;
+        %tmp.16 = ne %tmp.14 %tmp.15;
+        bf %tmp.16 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_8_95_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_8_95_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_20_95_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 93 12 ]
+        %tmp.17 = lgetv %hr.1;
+        symbol [ hr %tmp.17 93 23 25 ];
+        %tmp.18 = as %tmp.17 Float;
+        symbol [ Float %tmp.18 93 29 34 ];
+        %tmp.19 = 220.0;
+        %tmp.20 = div %tmp.18 %tmp.19;
+        %tmp.21 = 120;
+        %tmp.22 = as %tmp.21 Numeric;
+        symbol [ Numeric %tmp.22 93 50 57 ];
+        %tmp.23 = mul %tmp.20 %tmp.22;
+        lputv %offset.2 %tmp.23;
+        symbol [ offset %offset.2 93 12 18 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 94 12 ]
+        %tmp.24 = self;
+        symbol [ format %tmp.25 94 19 25 ];
+        %tmp.25 = getv function %tmp.24 :format;
+        %tmp.26 = "$1$ $2$";
+        %tmp.27 = newa 2;
+        %tmp.28 = lgetv %hr.1;
+        symbol [ hr %tmp.28 94 38 40 ];
+        %tmp.29 = dup %tmp.27;
+        %tmp.30 = aputv %tmp.29 0 %tmp.28;
+        symbol [ mColorZone %tmp.32 94 42 52 ];
+        %tmp.32 = getv ? :mColorZone;
+        %tmp.33 = 1;
+        %tmp.34 = agetv %tmp.32 %tmp.33;
+        %tmp.35 = dup %tmp.30;
+        %tmp.36 = aputv %tmp.35 1 %tmp.34;
+        %tmp.37 = invoke %tmp.24 %tmp.25(%tmp.26, %tmp.36);
+        lputv %text.3 %tmp.37;
+        symbol [ text %text.3 94 12 16 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_20_95_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_8_95_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_92_8_95_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 97 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_stop" ]
+        %thickness.4 = local;
+        symbol [ thickness %thickness.4 97 12 21 ];
+        symbol [ mOutRadius %tmp.39 97 24 34 ];
+        %tmp.39 = getv ? :mOutRadius;
+        symbol [ mInRadius %tmp.41 97 37 46 ];
+        %tmp.41 = getv ? :mInRadius;
+        %tmp.42 = sub %tmp.39 %tmp.41;
+        lputv %thickness.4 %tmp.42;
+        symbol [ thickness %thickness.4 97 12 21 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 99 8 ]
+        %tmp.43 = self;
+        symbol [ self %tmp.43 99 8 12 ];
+        symbol [ drawHrArc %tmp.44 99 13 22 ];
+        %tmp.44 = getv function %tmp.43 :drawHrArc;
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 99 23 25 ];
+        %tmp.46 = lgetv %offset.2;
+        symbol [ offset %tmp.46 99 27 33 ];
+        %tmp.47 = lgetv %thickness.4;
+        symbol [ thickness %tmp.47 99 35 44 ];
+        symbol [ mColorZone %tmp.49 99 46 56 ];
+        %tmp.49 = getv ? :mColorZone;
+        %tmp.50 = 1;
+        %tmp.51 = agetv %tmp.49 %tmp.50;
+        invoke %tmp.43 %tmp.44(%tmp.45, %tmp.46, %tmp.47, %tmp.51);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 101 8 ]
+        %tmp.52 = lgetv %dc;
+        symbol [ dc %tmp.52 101 8 10 ];
+        symbol [ setColor %tmp.53 101 11 19 ];
+        %tmp.53 = getv function %tmp.52 :setColor;
+        symbol [ mColorZone %tmp.55 101 20 30 ];
+        %tmp.55 = getv ? :mColorZone;
+        %tmp.56 = 0;
+        %tmp.57 = agetv %tmp.55 %tmp.56;
+        symbol [ Graphics %tmp.58 101 35 43 ];
+        %tmp.58 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.59 101 44 61 ];
+        %tmp.59 = getv %tmp.58 :COLOR_TRANSPARENT;
+        invoke %tmp.52 %tmp.53(%tmp.57, %tmp.59);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 102 8 ]
+        %tmp.60 = lgetv %dc;
+        symbol [ dc %tmp.60 102 8 10 ];
+        symbol [ drawText %tmp.61 102 11 19 ];
+        %tmp.61 = getv function %tmp.60 :drawText;
+        symbol [ mX %tmp.63 102 20 22 ];
+        %tmp.63 = getv ? :mX;
+        symbol [ mY %tmp.65 102 24 26 ];
+        %tmp.65 = getv ? :mY;
+        %tmp.66 = 110;
+        %tmp.67 = sub %tmp.65 %tmp.66;
+        symbol [ Graphics %tmp.68 102 32 40 ];
+        %tmp.68 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.69 102 41 52 ];
+        %tmp.69 = getv %tmp.68 :FONT_MEDIUM;
+        %tmp.70 = lgetv %text.3;
+        symbol [ text %tmp.70 102 54 58 ];
+        symbol [ Graphics %tmp.71 102 60 68 ];
+        %tmp.71 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.72 102 69 88 ];
+        %tmp.72 = getv %tmp.71 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.60 %tmp.61(%tmp.63, %tmp.67, %tmp.69, %tmp.70, %tmp.72);
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_82_36_103_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 105; @symbol_functiondef = [getSettings,105,20,31]; ]
+    protected
+    function getSettings() as Void {
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 109; @symbol_functiondef = [drawHrArc,109,20,29]; @symbol_param<0> = [dc,109,30,32]; @symbol_param<0>_type<0> = [Graphics,109,36,44]; @symbol_param<0>_type<1> = [Dc,109,45,47]; @symbol_param<1> = [arcLen,109,49,55]; @symbol_param<1>_type<0> = [Numeric,109,59,66]; @symbol_param<2> = [thick,109,68,73]; @symbol_param<2>_type<0> = [Number,109,77,83]; @symbol_param<3> = [hrZone,109,85,91]; @symbol_param<3>_type<0> = [String,109,95,101]; ]
+    protected
+    function drawHrArc(dc as Graphics.Dc, arcLen as Numeric, thick as Number, hrZone as String) as Void {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 111 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_stop" ]
+        %gap.1 = local;
+        symbol [ gap %gap.1 111 12 15 ];
+        %tmp.1 = 3;
+        lputv %gap.1 %tmp.1;
+        symbol [ gap %gap.1 111 12 15 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 112 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_stop" ]
+        %segment_len.2 = local;
+        symbol [ segment_len %segment_len.2 112 12 23 ];
+        %tmp.2 = 24;
+        lputv %segment_len.2 %tmp.2;
+        symbol [ segment_len %segment_len.2 112 12 23 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 113 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_stop" ]
+        %Colors.3 = local;
+        symbol [ Colors %Colors.3 113 12 18 ];
+        %tmp.3 = newa 5;
+        symbol [ Graphics %tmp.4 113 22 30 ];
+        %tmp.4 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.5 113 31 44 ];
+        %tmp.5 = getv %tmp.4 :COLOR_LT_GRAY;
+        %tmp.6 = dup %tmp.3;
+        %tmp.7 = aputv %tmp.6 0 %tmp.5;
+        symbol [ Graphics %tmp.8 113 46 54 ];
+        %tmp.8 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.9 113 55 65 ];
+        %tmp.9 = getv %tmp.8 :COLOR_BLUE;
+        %tmp.10 = dup %tmp.7;
+        %tmp.11 = aputv %tmp.10 1 %tmp.9;
+        symbol [ Graphics %tmp.12 113 67 75 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.13 113 76 87 ];
+        %tmp.13 = getv %tmp.12 :COLOR_GREEN;
+        %tmp.14 = dup %tmp.11;
+        %tmp.15 = aputv %tmp.14 2 %tmp.13;
+        symbol [ Graphics %tmp.16 113 89 97 ];
+        %tmp.16 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.17 113 98 110 ];
+        %tmp.17 = getv %tmp.16 :COLOR_YELLOW;
+        %tmp.18 = dup %tmp.15;
+        %tmp.19 = aputv %tmp.18 3 %tmp.17;
+        symbol [ Graphics %tmp.20 113 112 120 ];
+        %tmp.20 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.21 113 121 130 ];
+        %tmp.21 = getv %tmp.20 :COLOR_RED;
+        %tmp.22 = dup %tmp.19;
+        %tmp.23 = aputv %tmp.22 4 %tmp.21;
+        lputv %Colors.3 %tmp.23;
+        symbol [ Colors %Colors.3 113 12 18 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 114 8 ]
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_stop" ]
+        %zone.4 = local;
+        symbol [ zone %zone.4 114 12 16 ];
+        %tmp.24 = 6;
+        lputv %zone.4 %tmp.24;
+        symbol [ zone %zone.4 114 12 16 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 116 8 ]
+        %tmp.25 = lgetv %hrZone;
+        symbol [ hrZone %tmp.25 116 15 21 ];
+        push %tmp.25;
+        switch %tmp.25 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtBegin:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 117 12 ]
+        %tmp.26 = dup %tmp.25;
+        %tmp.27 = "L1";
+        %tmp.28 = getv function %tmp.26 :equals;
+        %tmp.29 = invoke %tmp.26 %tmp.28 (%tmp.27);
+        bt %tmp.29 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_117_12_117_38_switchCase;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 118 12 ]
+        %tmp.30 = dup %tmp.25;
+        %tmp.31 = "L2";
+        %tmp.32 = getv function %tmp.30 :equals;
+        %tmp.33 = invoke %tmp.30 %tmp.32 (%tmp.31);
+        bt %tmp.33 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_118_12_118_38_switchCase;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 119 12 ]
+        %tmp.34 = dup %tmp.25;
+        %tmp.35 = "L3";
+        %tmp.36 = getv function %tmp.34 :equals;
+        %tmp.37 = invoke %tmp.34 %tmp.36 (%tmp.35);
+        bt %tmp.37 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_119_12_119_38_switchCase;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 120 12 ]
+        %tmp.38 = dup %tmp.25;
+        %tmp.39 = "L4";
+        %tmp.40 = getv function %tmp.38 :equals;
+        %tmp.41 = invoke %tmp.38 %tmp.40 (%tmp.39);
+        bt %tmp.41 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_120_12_120_38_switchCase;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 121 12 ]
+        %tmp.42 = dup %tmp.25;
+        %tmp.43 = "L5";
+        %tmp.44 = getv function %tmp.42 :equals;
+        %tmp.45 = invoke %tmp.42 %tmp.44 (%tmp.43);
+        bt %tmp.45 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_121_12_121_38_switchCase;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtDefault:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_defaultCodeBegin;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_117_12_117_38_switchCase:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 117 23 ]
+        %tmp.46 = 0;
+        lputv %zone.4 %tmp.46;
+        symbol [ zone %zone.4 117 23 27 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 117 33 ]
+        goto break @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_118_12_118_38_switchCase:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 118 23 ]
+        %tmp.47 = 1;
+        lputv %zone.4 %tmp.47;
+        symbol [ zone %zone.4 118 23 27 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 118 33 ]
+        goto break @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_119_12_119_38_switchCase:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 119 23 ]
+        %tmp.48 = 2;
+        lputv %zone.4 %tmp.48;
+        symbol [ zone %zone.4 119 23 27 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 119 33 ]
+        goto break @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_120_12_120_38_switchCase:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 120 23 ]
+        %tmp.49 = 3;
+        lputv %zone.4 %tmp.49;
+        symbol [ zone %zone.4 120 23 27 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 120 33 ]
+        goto break @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_121_12_121_38_switchCase:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 121 23 ]
+        %tmp.50 = 4;
+        lputv %zone.4 %tmp.50;
+        symbol [ zone %zone.4 121 23 27 ];
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 121 33 ]
+        goto break @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_defaultCodeBegin:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_116_8_122_8_switchStmtEnd:
+        pop;
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 124 8 ]
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 124 8 10 ];
+        symbol [ setPenWidth %tmp.52 124 11 22 ];
+        %tmp.52 = getv function %tmp.51 :setPenWidth;
+        %tmp.53 = lgetv %thick;
+        symbol [ thick %tmp.53 124 23 28 ];
+        invoke %tmp.51 %tmp.52(%tmp.53);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 125 8 ]
+        %tmp.54 = lgetv %dc;
+        symbol [ dc %tmp.54 125 8 10 ];
+        symbol [ drawArc %tmp.55 125 11 18 ];
+        %tmp.55 = getv function %tmp.54 :drawArc;
+        symbol [ mX %tmp.57 125 19 21 ];
+        %tmp.57 = getv ? :mX;
+        symbol [ mY %tmp.59 125 23 25 ];
+        %tmp.59 = getv ? :mY;
+        symbol [ mInRadius %tmp.61 125 27 36 ];
+        %tmp.61 = getv ? :mInRadius;
+        %tmp.62 = lgetv %thick;
+        symbol [ thick %tmp.62 125 37 42 ];
+        %tmp.63 = 2;
+        %tmp.64 = div %tmp.62 %tmp.63;
+        %tmp.65 = add %tmp.61 %tmp.64;
+        symbol [ Graphics %tmp.66 125 46 54 ];
+        %tmp.66 = getm $.Toybox.Graphics;
+        symbol [ ARC_CLOCKWISE %tmp.67 125 55 68 ];
+        %tmp.67 = getv %tmp.66 :ARC_CLOCKWISE;
+        %tmp.68 = 150;
+        %tmp.69 = 150;
+        %tmp.70 = lgetv %arcLen;
+        symbol [ arcLen %tmp.70 125 79 85 ];
+        %tmp.71 = sub %tmp.69 %tmp.70;
+        invoke %tmp.54 %tmp.55(%tmp.57, %tmp.59, %tmp.65, %tmp.67, %tmp.68, %tmp.71);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 127 8 ]
+        for @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_test @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_incr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_init:
+        [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_begin" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_end" ]
+        %i.5 = local;
+        symbol [ i %i.5 127 16 17 ];
+        %tmp.72 = 0;
+        lputv %i.5 %tmp.72;
+        symbol [ i %i.5 127 16 17 ];
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_test:
+        %tmp.73 = lgetv %i.5;
+        symbol [ i %tmp.73 127 21 22 ];
+        %tmp.74 = 5;
+        %tmp.75 = lt %tmp.73 %tmp.74;
+        bf %tmp.75 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_begin:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_30_135_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 129 12 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_12_131_12_if_stmt:
+        %tmp.76 = lgetv %i.5;
+        symbol [ i %tmp.76 129 15 16 ];
+        %tmp.77 = lgetv %zone.4;
+        symbol [ zone %tmp.77 129 20 24 ];
+        %tmp.78 = eq %tmp.76 %tmp.77;
+        bf %tmp.78 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_12_131_12_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_12_131_12_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_25_131_12_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 130 16 ]
+        %tmp.79 = lgetv %dc;
+        symbol [ dc %tmp.79 130 16 18 ];
+        symbol [ setPenWidth %tmp.80 130 19 30 ];
+        %tmp.80 = getv function %tmp.79 :setPenWidth;
+        %tmp.81 = lgetv %thick;
+        symbol [ thick %tmp.81 130 31 36 ];
+        %tmp.82 = 3;
+        %tmp.83 = mul %tmp.81 %tmp.82;
+        invoke %tmp.79 %tmp.80(%tmp.83);
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_25_131_12_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_12_131_12_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_129_12_131_12_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 132 12 ]
+        %tmp.84 = lgetv %dc;
+        symbol [ dc %tmp.84 132 12 14 ];
+        symbol [ setColor %tmp.85 132 15 23 ];
+        %tmp.85 = getv function %tmp.84 :setColor;
+        %tmp.86 = lgetv %Colors.3;
+        symbol [ Colors %tmp.86 132 24 30 ];
+        %tmp.87 = lgetv %i.5;
+        symbol [ i %tmp.87 132 31 32 ];
+        %tmp.88 = agetv %tmp.86 %tmp.87;
+        symbol [ Graphics %tmp.89 132 35 43 ];
+        %tmp.89 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.90 132 44 61 ];
+        %tmp.90 = getv %tmp.89 :COLOR_TRANSPARENT;
+        invoke %tmp.84 %tmp.85(%tmp.88, %tmp.90);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 133 12 ]
+        %tmp.91 = lgetv %dc;
+        symbol [ dc %tmp.91 133 12 14 ];
+        symbol [ drawArc %tmp.92 133 15 22 ];
+        %tmp.92 = getv function %tmp.91 :drawArc;
+        symbol [ mX %tmp.94 133 23 25 ];
+        %tmp.94 = getv ? :mX;
+        symbol [ mY %tmp.96 133 27 29 ];
+        %tmp.96 = getv ? :mY;
+        symbol [ mInRadius %tmp.98 133 31 40 ];
+        %tmp.98 = getv ? :mInRadius;
+        %tmp.99 = lgetv %thick;
+        symbol [ thick %tmp.99 133 41 46 ];
+        %tmp.100 = 2;
+        %tmp.101 = div %tmp.99 %tmp.100;
+        %tmp.102 = add %tmp.98 %tmp.101;
+        symbol [ Graphics %tmp.103 133 50 58 ];
+        %tmp.103 = getm $.Toybox.Graphics;
+        symbol [ ARC_CLOCKWISE %tmp.104 133 59 72 ];
+        %tmp.104 = getv %tmp.103 :ARC_CLOCKWISE;
+        %tmp.105 = 150;
+        %tmp.106 = lgetv %i.5;
+        symbol [ i %tmp.106 133 78 79 ];
+        %tmp.107 = lgetv %segment_len.2;
+        symbol [ segment_len %tmp.107 133 80 91 ];
+        %tmp.108 = mul %tmp.106 %tmp.107;
+        %tmp.109 = sub %tmp.105 %tmp.108;
+        %tmp.110 = 150;
+        %tmp.111 = lgetv %i.5;
+        symbol [ i %tmp.111 133 98 99 ];
+        %tmp.112 = 1;
+        %tmp.113 = add %tmp.111 %tmp.112;
+        %tmp.114 = lgetv %segment_len.2;
+        symbol [ segment_len %tmp.114 133 103 114 ];
+        %tmp.115 = mul %tmp.113 %tmp.114;
+        %tmp.116 = sub %tmp.110 %tmp.115;
+        %tmp.117 = lgetv %gap.1;
+        symbol [ gap %tmp.117 133 115 118 ];
+        %tmp.118 = add %tmp.116 %tmp.117;
+        invoke %tmp.91 %tmp.92(%tmp.94, %tmp.96, %tmp.102, %tmp.104, %tmp.109, %tmp.118);
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 134 12 ]
+        %tmp.119 = lgetv %dc;
+        symbol [ dc %tmp.119 134 12 14 ];
+        symbol [ setPenWidth %tmp.120 134 15 26 ];
+        %tmp.120 = getv function %tmp.119 :setPenWidth;
+        %tmp.121 = lgetv %thick;
+        symbol [ thick %tmp.121 134 27 32 ];
+        invoke %tmp.119 %tmp.120(%tmp.121);
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_30_135_8_stop:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_incr:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 127 ]
+        %tmp.124 = lgetv %i.5;
+        symbol [ i %tmp.124 127 26 27 ];
+        %tmp.125 = add %tmp.124 1;
+        lputv %i.5 %tmp.125;
+        symbol [ i %i.5 127 26 27 ];
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_test;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_127_8_135_8_for_end:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_109_111_136_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 138; @symbol_functiondef = [max,138,13,16]; @symbol_param<0> = [a,138,17,18]; @symbol_param<0>_type<0> = [Number,138,22,28]; @symbol_param<1> = [b,138,30,31]; @symbol_param<1>_type<0> = [Number,138,35,41]; @symbol_return<0> = [Number,138,46,52]; ]
+    function max(a as Number, b as Number) as Number {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_138_53_143_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 139 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_8_141_8_if_stmt:
+        %tmp.1 = lgetv %a;
+        symbol [ a %tmp.1 139 11 12 ];
+        %tmp.2 = lgetv %b;
+        symbol [ b %tmp.2 139 15 16 ];
+        %tmp.3 = gt %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_8_141_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_8_141_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_17_141_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 140 12 ]
+        %tmp.4 = lgetv %a;
+        symbol [ a %tmp.4 140 19 20 ];
+        ret %tmp.4;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_17_141_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_8_141_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_139_8_141_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 142 8 ]
+        %tmp.5 = lgetv %b;
+        symbol [ b %tmp.5 142 15 16 ];
+        ret %tmp.5;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_138_53_143_4_stop:
+    }
+    [ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 144; @symbol_functiondef = [min,144,13,16]; @symbol_param<0> = [a,144,17,18]; @symbol_param<0>_type<0> = [Number,144,22,28]; @symbol_param<1> = [b,144,30,31]; @symbol_param<1>_type<0> = [Number,144,35,41]; @symbol_return<0> = [Number,144,46,52]; ]
+    function min(a as Number, b as Number) as Number {
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_144_53_149_4_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 145 8 ]
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_8_147_8_if_stmt:
+        %tmp.1 = lgetv %a;
+        symbol [ a %tmp.1 145 11 12 ];
+        %tmp.2 = lgetv %b;
+        symbol [ b %tmp.2 145 15 16 ];
+        %tmp.3 = gt %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_8_147_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_8_147_8_if_true:
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_17_147_8_start:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 146 12 ]
+        %tmp.4 = lgetv %b;
+        symbol [ b %tmp.4 146 19 20 ];
+        ret %tmp.4;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_17_147_8_stop:
+        goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_8_147_8_if_end;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_145_8_147_8_if_end:
+[ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc" 148 8 ]
+        %tmp.5 = lgetv %a;
+        symbol [ a %tmp.5 148 15 16 ];
+        ret %tmp.5;
+C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_Drawables_Heartrate_mc_144_53_149_4_stop:
+    }
+}
+[ @file = "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\Drawables\Heartrate.mc"; @line = 1; ]
+<init> {
+}
