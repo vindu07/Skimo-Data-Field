@@ -8,7 +8,7 @@
       "entries" : [ {
         "key" : "layout-color",
         "valueType" : "number",
-        "defaultValue" : 5592405,
+        "defaultValue" : 11184810,
         "configTitle" : "LayoutColorTitle",
         "configPrompt" : "LayoutColorPrompt",
         "configType" : "list",
@@ -488,7 +488,7 @@
       }, {
         "key" : "pos-color",
         "valueType" : "number",
-        "defaultValue" : 5592405,
+        "defaultValue" : 11184810,
         "configTitle" : "PosColorTitle",
         "configPrompt" : null,
         "configType" : "list",

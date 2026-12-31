@@ -15,4 +15,4 @@
 Note that this field is under development, it may crash or behave differently than expected.
 Any suggestion for improvement is welcome, thank you for the support!
 
-Link to the store -> 
+Link to the store -> https://apps.garmin.com/apps/c09c4838-a1ff-4fed-b122-17171f860461

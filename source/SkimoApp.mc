@@ -6,12 +6,18 @@ var SETTINGSCHANGED as Lang.Boolean = true;
 
 class SkimoApp extends Application.AppBase {
 
+    enum Mode {
+        DARK_MODE,
+        LIGHT_MODE
+    }
+
     function initialize() {
         AppBase.initialize();
     }
 
     // onStart() is called on application start up
     function onStart(state as Dictionary?) as Void {
+
     }
 
     // onStop() is called when your application is exiting
