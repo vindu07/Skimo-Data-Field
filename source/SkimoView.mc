@@ -3,8 +3,18 @@ import Toybox.Graphics;
 import Toybox.Lang;
 import Toybox.WatchUi;
 import Toybox.Position;
+import Toybox.Application;
 
 class SkimoView extends WatchUi.DataField {
+
+    hidden var mBgColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mTimerColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mAscentColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mDescentColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mPaceColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mDistColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mPosColor as ColorValue = Graphics.COLOR_WHITE;
+    hidden var mInfoColor as ColorValue = Graphics.COLOR_WHITE;
 
     hidden var mVspeedArr as Array = [0];
     hidden var mLastAlt as Numeric = 0;
@@ -22,6 +32,7 @@ class SkimoView extends WatchUi.DataField {
 
     function initialize() {
         DataField.initialize();
+        self.getSettings();
     }
 
     // Set your layout here. Anytime the size of obscurity of
@@ -96,6 +107,11 @@ class SkimoView extends WatchUi.DataField {
 
         // Call parent's onUpdate(dc) to redraw the layout
         View.onUpdate(dc);
+
+        if(SETTINGSCHANGED){
+            self.getSettings();
+            self.applySettings();
+        }
 
         SETTINGSCHANGED = false;
     }
@@ -323,5 +339,30 @@ class SkimoView extends WatchUi.DataField {
             System.println("ERROR -- SkimoView.getVspeed -- " + ex.getErrorMessage());
             return 0;
         }
+    }
+
+
+    hidden function getSettings() as Void {
+
+        mBgColor = Properties.getValue("background-color") as ColorValue;
+        mTimerColor = Properties.getValue("timer-color") as ColorValue;
+        mAscentColor = Properties.getValue("ascent-color") as ColorValue;
+        mDescentColor = Properties.getValue("descent-color") as ColorValue;
+        mPaceColor = Properties.getValue("pace_vspeed-color") as ColorValue;
+        mDistColor = Properties.getValue("distance-color") as ColorValue;
+        mPosColor = Properties.getValue("pos-color") as ColorValue;
+        mInfoColor = Properties.getValue("time-color") as ColorValue;
+
+        
+    }
+
+    hidden function applySettings() as Void {
+        (View.findDrawableById("timer") as Text).setColor(mTimerColor);
+        (View.findDrawableById("distance") as Text).setColor(mDistColor);
+        (View.findDrawableById("ascent") as Text).setColor(mAscentColor);
+        (View.findDrawableById("pace_vspeed") as Text).setColor(mPaceColor);
+        (View.findDrawableById("descent") as Text).setColor(mDescentColor);
+        (View.findDrawableById("time_alt_hdg") as Text).setColor(mInfoColor);
+        (View.findDrawableById("pos") as Text).setColor(mPosColor);
     }
 }
