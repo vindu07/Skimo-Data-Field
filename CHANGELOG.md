@@ -1,5 +1,10 @@
 # Changelog
 
+v1.0.0 - 2026/12/31
+- Added current speed in the info
+- More settings
+- Improved smoothing for vertical speed value (more stable now)
+
 v0.0.2 - 2026/12/31
 - Bugs fixed
 
