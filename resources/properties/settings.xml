@@ -1,4 +1,9 @@
 <settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    
+    <setting propertyKey="@Properties.appVersion" title="@Strings.AppVersionTitle">
+        <settingConfig type="alphaNumeric" readonly="true" />
+    </setting>
+
     <group id="colors" title="@Strings.ColorGroupTitle">
         <setting propertyKey="@Properties.layout-color" title="@Strings.LayoutColorTitle" prompt="@Strings.LayoutColorPrompt">
             <settingConfig type="list">
@@ -173,4 +178,25 @@
         </setting>
     </group>
     
+    <group id="data" title="@Strings.DataGroupTitle">
+        <setting propertyKey="@Properties.show-pace" title="@Strings.ShowPaceTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.show-vspeed" title="@Strings.ShowVspeedTitle">
+            <settingConfig type="boolean"/>
+        </setting>
+        <setting propertyKey="@Properties.show-time" title="@Strings.ShowTimeTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.show-alt" title="@Strings.ShowAltTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.show-hdg" title="@Strings.ShowHdgTitle">
+            <settingConfig type="boolean" />
+        </setting>
+        <setting propertyKey="@Properties.show-speed" title="@Strings.ShowSpeedTitle">
+            <settingConfig type="boolean" />
+        </setting>
+    </group>
+
 </settings>

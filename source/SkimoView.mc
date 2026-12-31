@@ -16,9 +16,18 @@ class SkimoView extends WatchUi.DataField {
     hidden var mPosColor as ColorValue = Graphics.COLOR_WHITE;
     hidden var mInfoColor as ColorValue = Graphics.COLOR_WHITE;
 
+    hidden var mShowPace as Boolean = true;
+    hidden var mShowVspeed as Boolean = true;
+    hidden var mShowTime as Boolean = true;
+    hidden var mShowAlt as Boolean = true;
+    hidden var mShowHdg as Boolean = true;
+    hidden var mShowSpeed as Boolean = true;
+
     hidden var mVspeedArr as Array = [0];
     hidden var mLastAlt as Numeric = 0;
     hidden var mLastTime as Numeric = 0;
+    hidden var mLastVspeed as Numeric = 0;
+    hidden var mWindowSize = 10;    ;
 
     hidden var mTimer as String = "--";
     hidden var mPace_vspeed as String = "--";
@@ -27,8 +36,8 @@ class SkimoView extends WatchUi.DataField {
     hidden var mDescent as String = "--";
     hidden var mTime_alt_hdg as String = "--";
     hidden var mPos as String = "--";
-    hidden var mBatColor as ColorValue = Graphics.COLOR_GREEN;
-    hidden var mGpsColor as ColorValue = Graphics.COLOR_BLUE;
+    hidden var mBatColor as ColorValue = Graphics.COLOR_DK_GRAY;
+    hidden var mGpsColor as ColorValue = Graphics.COLOR_DK_GRAY;
 
     function initialize() {
         DataField.initialize();
@@ -52,6 +61,7 @@ class SkimoView extends WatchUi.DataField {
         var ascent = null;
         var descent = null;
         var pace = null;
+        var speed = null;
         var vspeed = null;
         var alt = null;
         var hdg = null;
@@ -63,6 +73,7 @@ class SkimoView extends WatchUi.DataField {
             var deviceInfo = System.getSystemStats();
 
             timer = info.timerTime != null ? info.timerTime/1000.0 : null;
+            speed = info.currentSpeed != null ? info.currentSpeed*3.6 : null;
             pace = (info.currentSpeed != null && info.currentSpeed !=0) ? 60.0/(info.currentSpeed*3.6) : null; //pace in min/km
             distance = info.elapsedDistance != null ? info.elapsedDistance/1000.0 : null; // dist in km
             ascent = info.totalAscent;
@@ -84,7 +95,7 @@ class SkimoView extends WatchUi.DataField {
         mAscent = self.ascentString(ascent);
         mDescent = self.descentString(descent);
         mDistance = self.distanceString(distance);
-        mTime_alt_hdg = self.infoString(alt, hdg);
+        mTime_alt_hdg = self.infoString(alt, hdg, speed);
         mPos = self.positionString(pos);
         mBatColor = self.batColor(bat);
         mGpsColor = self.gpsColor(gps);
@@ -94,7 +105,12 @@ class SkimoView extends WatchUi.DataField {
     // Display the value you computed here. This will be called
     // once a second when the data field is visible.
     function onUpdate(dc as Dc) as Void {
-        // Set the background color
+
+        if(SETTINGSCHANGED){
+            self.getSettings();
+            self.applySettings();
+        }
+
         (View.findDrawableById("timer") as Text).setText(mTimer);
         (View.findDrawableById("distance") as Text).setText(mDistance);
         (View.findDrawableById("ascent") as Text).setText(mAscent);
@@ -108,11 +124,6 @@ class SkimoView extends WatchUi.DataField {
         // Call parent's onUpdate(dc) to redraw the layout
         View.onUpdate(dc);
 
-        if(SETTINGSCHANGED){
-            self.getSettings();
-            self.applySettings();
-        }
-
         SETTINGSCHANGED = false;
     }
 
@@ -121,20 +132,40 @@ class SkimoView extends WatchUi.DataField {
         try{
             var part1, part2;
             
-            if(pace == null){
-                part1 = "--/km";
+            if(mShowPace){
+                if(pace == null){
+                    part1 = "--/km";
+                }
+                else{
+                    part1 = format("$1$/km", [pace.format("%2.2f")]);
+                }
+            }else{
+                part1 = "";
             }
-            else{
-                part1 = format("$1$/km", [pace.format("%2.1f")]);
-            }
-            if(vspeed == null){
-                part2 = "--m/h";
-            }
-            else{
-                part2 = format("$1$m/h", [vspeed.format("%4d")]);
+            if(mShowVspeed){
+                if(vspeed == null){
+                    part2 = "--m/h";
+                }
+                else{
+                    part2 = format("$1$m/h", [vspeed.format("%d")]);
+                }
+            }else{
+                part2 = "";
             }
             
-            return (part1 + "  " + part2);
+            if(mShowPace && mShowVspeed){
+                return (part1 + "  |  " + part2);
+            }
+            else if(mShowPace){
+                return part1;
+            }
+            else if(mShowVspeed){
+                return part2;
+            }
+            else{
+                return "";
+            }
+            
 
         }catch(ex){
             System.println("ERROR -- SkimoView.paceString -- " + ex.getErrorMessage());
@@ -216,28 +247,59 @@ class SkimoView extends WatchUi.DataField {
         }
     }
 
-    hidden function infoString(alt as Numeric?, hdg as Numeric?) as String {
+    hidden function infoString(alt as Numeric?, hdg as Numeric?, speed as Numeric?) as String {
             
         try{
-            var part1, part2;
-            if(alt == null){
-                part1 = "  --  ";
+            var part1, part2, part3, timeStr;
+
+            // time
+            if(mShowTime){
+                var time = Time.Gregorian.info(Time.now(), Time.FORMAT_SHORT);
+                timeStr = format("$1$:$2$  ", [time.hour.format("%02d"), time.min.format("%02d")]);
             }
             else{
-                part1 = alt.format("%4d");
-            }
-            if(hdg == null){
-                part2 = "  --  ";
-            }
-            else{
-                if(hdg < 0){
-                    hdg += 360;
-                }
-                part2 = hdg.format("%03d");
+                timeStr = "";
             }
             
-            var time = Time.Gregorian.info(Time.now(), Time.FORMAT_SHORT);
-            var string = format("$1$:$2$  $3$m  $4$°", [time.hour.format("%02d"), time.min.format("%02d"), part1, part2]);
+            // alt
+            if(mShowAlt){
+                if(alt == null){
+                    part1 = "  --  ";
+                }
+                else{
+                    part1 = format("$1$m  ", [alt.format("%4d")]);
+                }
+            }else{
+                part1 = "";
+            }
+            // hdg
+            if(mShowHdg){
+                if(hdg == null){
+                    part2 = "  --  ";
+                }
+                else{
+                    if(hdg < 0){
+                        hdg += 360;
+                    }
+                    part2 = format("$1$°  ", [hdg.format("%03d")]);
+                }
+            }else{
+                part2 = "";
+            }
+            // speed
+            if(mShowSpeed){
+                if(speed == null){
+                    part3 = "  --  ";
+                }
+                else{
+                    part3 = format("$1$km/h", [speed.format("%3.1f")]);
+                }
+            }else{
+                part3 = "";
+            }
+            
+            
+            var string = format("$1$$2$$3$$4$", [timeStr, part1, part2, part3]);
             
             return string;
 
@@ -270,7 +332,7 @@ class SkimoView extends WatchUi.DataField {
             
         try{
             if(bat == null){
-                return Graphics.COLOR_WHITE;
+                return Graphics.COLOR_DK_GRAY;
             }
             else if(bat < 20){
                 return Graphics.COLOR_RED;
@@ -292,7 +354,7 @@ class SkimoView extends WatchUi.DataField {
             
         try{
             if(gps == null){
-                return Graphics.COLOR_WHITE;
+                return Graphics.COLOR_DK_GRAY;
             }
             else if(gps < 2){
                 return Graphics.COLOR_RED;
@@ -316,23 +378,27 @@ class SkimoView extends WatchUi.DataField {
             if(currAlt == null){
                 return null;
             }
-            var currVspeed, i;
-            var currTime = System.getTimer(); //millisec
+            var currVspeed, smoothedVspeed;
+            var currTime = System.getTimer(); // millisec
             var mean = 0;
 
-            currVspeed = ((currAlt as Float) - (mLastAlt as Float))/((currTime as Float) - (mLastTime as Float)); // dh/dt
+            currVspeed = ((currAlt as Float) - (mLastAlt as Float))/((currTime as Float) - (mLastTime as Float)); // vspeed in m/millisecond
+            currVspeed *= 1000*3600; // m/h
             self.mVspeedArr.add(currVspeed);
-            if(self.mVspeedArr.size() > 10){
+            
+            // smoothing array max size 
+            if(self.mVspeedArr.size() > mWindowSize){
                 self.mVspeedArr = self.mVspeedArr.slice(1, null) as Array;
             }
 
-            for(i=0; i<self.mVspeedArr.size(); i++){
-                mean += self.mVspeedArr[i];
-            }
-            mean /= (i as Float);
+            mVspeedArr.sort(null); // sort in ascending order
+            smoothedVspeed = mVspeedArr[Math.floor(mVspeedArr.size()/2) as Number];
+
+            mean = (smoothedVspeed+mLastVspeed)/2.0 as Float;
 
             mLastAlt = currAlt;
             mLastTime = currTime;
+            mLastVspeed = smoothedVspeed;
 
             return mean;
         }catch(ex){
@@ -353,7 +419,12 @@ class SkimoView extends WatchUi.DataField {
         mPosColor = Properties.getValue("pos-color") as ColorValue;
         mInfoColor = Properties.getValue("time-color") as ColorValue;
 
-        
+        mShowPace = Properties.getValue("show-pace") as Boolean;
+        mShowVspeed = Properties.getValue("show-vspeed") as Boolean;
+        mShowTime = Properties.getValue("show-time") as Boolean;
+        mShowAlt = Properties.getValue("show-alt") as Boolean;
+        mShowHdg = Properties.getValue("show-hdg") as Boolean;
+        mShowSpeed = Properties.getValue("show-speed") as Boolean;
     }
 
     hidden function applySettings() as Void {

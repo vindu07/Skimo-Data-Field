@@ -2,6 +2,8 @@
     <string id="AppName">LetsGoSkimo</string>
     
     <!--TITLES-->
+    <string id="AppVersionTitle">App Version</string>   
+
     <string id="LayoutColorTitle">Layout Color</string>
     <string id="TimerColorTitle">Timer Color</string>
     <string id="AscentColorTitle">Ascent Color</string>
@@ -12,7 +14,15 @@
     <string id="DescentColorTitle">Descent Color</string>
     <string id="PosColorTitle">Position Color</string>
 
+    <string id="ShowPaceTitle">Pace</string>
+    <string id="ShowVspeedTitle">Vertical Speed</string>
+    <string id="ShowTimeTitle">Time</string>
+    <string id="ShowAltTitle">Altitude</string>
+    <string id="ShowHdgTitle">Heading</string>
+    <string id="ShowSpeedTitle">Speed</string>
+
     <string id="ColorGroupTitle">Colors</string>
+    <string id="DataGroupTitle">Data</string>
 
     <!--PROMPTS-->
     <string id="LayoutColorPrompt">insert the color</string>

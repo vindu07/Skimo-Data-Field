@@ -1,6 +1,6 @@
 <properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
-
-    <property type="number" id="bg-col">1</property>    
+   
+    <property type="string" id="appVersion">1.0.0</property>   
 
     <property type="number" id="layout-color">0xAAAAAA</property>
     <property type="number" id="timer-color">0x00AAFF</property>
@@ -11,5 +11,12 @@
     <property type="number" id="distance-color">0xFFFFFF</property>
     <property type="number" id="descent-color">0xFFFFFF</property>
     <property type="number" id="pos-color">0xAAAAAA</property>
+
+    <property type="boolean" id="show-pace">true</property>
+    <property type="boolean" id="show-vspeed">true</property>
+    <property type="boolean" id="show-time">true</property>
+    <property type="boolean" id="show-alt">true</property>
+    <property type="boolean" id="show-hdg">true</property>
+    <property type="boolean" id="show-speed">true</property>
 
 </properties>
