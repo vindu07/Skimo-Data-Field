@@ -7,6 +7,7 @@
             <param name="y">130</param>
             <param name="inRadius">125</param>
             <param name="outRadius">130</param>
+            <param name="textPos">20</param>
         </drawable>
         <drawable class="Layout">
             <param name="y1">85</param>
@@ -19,8 +20,8 @@
         <label id="distance" x="65" y="130" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_TINY" />
         <label id="ascent" x="195" y="90" color="Graphics.COLOR_BLUE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_MEDIUM" />
         <label id="descent" x="195" y="130" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_TINY" />
-        <label id="time_alt_hdg" x="130" y="175" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
-        <label id="pos" x="130" y="200" color="Graphics.COLOR_LT_GRAY" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="time_alt_hdg" x="center" y="175" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="pos" x="center" y="200" color="Graphics.COLOR_LT_GRAY" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
         <label id="gps" x="105" y="230" color="Graphics.COLOR_BLUE" text="GPS" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
         <label id="bat" x="155" y="230" color="Graphics.COLOR_GREEN" text="BAT" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
         

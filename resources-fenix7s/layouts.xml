@@ -1,0 +1,30 @@
+<layouts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- A generic, centered layout. -->
+    <layout id="MainLayout">
+        <drawable class="Background" />
+        <drawable class="Heartrate">
+            <param name="x">120</param>
+            <param name="y">120</param>
+            <param name="inRadius">116</param>
+            <param name="outRadius">120</param>
+            <param name="textPos">18</param>
+        </drawable>
+        <drawable class="Layout">
+            <param name="y1">76</param>
+            <param name="y2">148</param>
+            <param name="x1">120</param>
+            <param name="thickness">3</param>
+        </drawable>
+        <label id="pace_vspeed" x="center" y="54" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="timer" x="58" y="81" color="Graphics.COLOR_BLUE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_MEDIUM" />
+        <label id="distance" x="58" y="120" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_TINY" />
+        <label id="ascent" x="175" y="81" color="Graphics.COLOR_BLUE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_MEDIUM" />
+        <label id="descent" x="175" y="120" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_TINY" />
+        <label id="time_alt_hdg" x="center" y="157" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="pos" x="center" y="180" color="Graphics.COLOR_LT_GRAY" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="gps" x="94" y="207" color="Graphics.COLOR_BLUE" text="GPS" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        <label id="bat" x="139" y="207" color="Graphics.COLOR_GREEN" text="BAT" justification="Graphics.TEXT_JUSTIFY_CENTER" font="Graphics.FONT_XTINY" />
+        
+    </layout>
+
+</layouts>

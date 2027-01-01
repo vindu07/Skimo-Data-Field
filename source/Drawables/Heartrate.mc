@@ -19,6 +19,7 @@ class Heartrate extends WatchUi.Drawable {
     hidden var mY as Numeric;
     hidden var mInRadius as Numeric;
     hidden var mOutRadius as Numeric;
+    hidden var mTextPos as Numeric;
 
     function initialize(params as Dictionary) {
         params[:identifier] = "Heartrate";
@@ -29,6 +30,7 @@ class Heartrate extends WatchUi.Drawable {
         mY = params[:y] as Numeric;
         mInRadius = params[:inRadius] as Numeric;
         mOutRadius = params[:outRadius] as Numeric;
+        mTextPos = params[:textPos] as Numeric;
 
         if(heartZones != null){
             zone1 = heartZones[2];
@@ -99,7 +101,7 @@ class Heartrate extends WatchUi.Drawable {
         self.drawHrArc(dc, offset, thickness, mColorZone[1]);
         
         dc.setColor(mColorZone[0], Graphics.COLOR_TRANSPARENT);     
-        dc.drawText(mX, mY-110, Graphics.FONT_MEDIUM, text, Graphics.TEXT_JUSTIFY_CENTER);
+        dc.drawText(mX, mTextPos, Graphics.FONT_MEDIUM, text, Graphics.TEXT_JUSTIFY_CENTER);
     }
 
     hidden function getSettings() as Void {
