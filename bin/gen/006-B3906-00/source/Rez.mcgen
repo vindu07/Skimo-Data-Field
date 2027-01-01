@@ -11,63 +11,70 @@ module Rez {
 
     module Layouts {
         function MainLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_var_dc_getHeight = dc.getHeight();
-
-            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
-
             var rez_cmp_local_custom_drawable_11939594661139614796 = new Background();
 
-            var rez_cmp_local_text_label = new WatchUi.Text({:identifier=>"label", :color=>Graphics.COLOR_LT_GRAY, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((rez_cmp_local_var_dc_getHeight - dc.getFontHeight(Graphics.FONT_TINY)) * 0.5), :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_TINY});
+            var rez_cmp_local_custom_drawable_83741574912206153191 = new Heartrate({:x=>130, :y=>130, :inRadius=>125, :outRadius=>130});
 
-            var rez_cmp_local_text_value = new WatchUi.Text({:identifier=>"value", :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((rez_cmp_local_var_dc_getHeight - dc.getFontHeight(Graphics.FONT_LARGE)) * 0.5), :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_LARGE});
+            var rez_cmp_local_custom_drawable_11824933295158922413 = new Layout({:thickness=>3, :y1=>85, :y2=>165, :x1=>130});
 
-            return [rez_cmp_local_custom_drawable_11939594661139614796, rez_cmp_local_text_label, rez_cmp_local_text_value] as Array<WatchUi.Drawable>;
-        }
+            var rez_cmp_local_text_pace_vspeed = new WatchUi.Text({:identifier=>"pace_vspeed", :color=>Graphics.COLOR_WHITE, :locX=>(dc.getWidth() * 0.5), :locY=>60, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-        function TopLeftLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_custom_drawable_83741574912206153191 = new Background();
+            var rez_cmp_local_text_timer = new WatchUi.Text({:identifier=>"timer", :color=>Graphics.COLOR_BLUE, :locX=>65, :locY=>90, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
 
-            var rez_cmp_local_text_label = new WatchUi.Text({:identifier=>"label", :color=>Graphics.COLOR_LT_GRAY, :locX=>95, :locY=>75, :justification=>Graphics.TEXT_JUSTIFY_RIGHT, :font=>Graphics.FONT_TINY});
+            var rez_cmp_local_text_distance = new WatchUi.Text({:identifier=>"distance", :color=>Graphics.COLOR_WHITE, :locX=>65, :locY=>130, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_TINY});
 
-            var rez_cmp_local_text_value = new WatchUi.Text({:identifier=>"value", :color=>Graphics.COLOR_WHITE, :locX=>95, :locY=>42, :justification=>Graphics.TEXT_JUSTIFY_RIGHT, :font=>Graphics.FONT_LARGE});
+            var rez_cmp_local_text_ascent = new WatchUi.Text({:identifier=>"ascent", :color=>Graphics.COLOR_BLUE, :locX=>195, :locY=>90, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
 
-            return [rez_cmp_local_custom_drawable_83741574912206153191, rez_cmp_local_text_label, rez_cmp_local_text_value] as Array<WatchUi.Drawable>;
-        }
+            var rez_cmp_local_text_descent = new WatchUi.Text({:identifier=>"descent", :color=>Graphics.COLOR_WHITE, :locX=>195, :locY=>130, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_TINY});
 
-        function TopRightLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_custom_drawable_11824933295158922413 = new Background();
+            var rez_cmp_local_text_time_alt_hdg = new WatchUi.Text({:identifier=>"time_alt_hdg", :color=>Graphics.COLOR_WHITE, :locX=>130, :locY=>175, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-            var rez_cmp_local_text_label = new WatchUi.Text({:identifier=>"label", :color=>Graphics.COLOR_LT_GRAY, :locX=>14, :locY=>75, :justification=>Graphics.TEXT_JUSTIFY_LEFT, :font=>Graphics.FONT_TINY});
+            var rez_cmp_local_text_pos = new WatchUi.Text({:identifier=>"pos", :color=>Graphics.COLOR_LT_GRAY, :locX=>130, :locY=>200, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-            var rez_cmp_local_text_value = new WatchUi.Text({:identifier=>"value", :color=>Graphics.COLOR_WHITE, :locX=>14, :locY=>42, :justification=>Graphics.TEXT_JUSTIFY_LEFT, :font=>Graphics.FONT_LARGE});
+            var rez_cmp_local_text_gps = new WatchUi.Text({:identifier=>"gps", :color=>Graphics.COLOR_BLUE, :locX=>105, :locY=>230, :text=>"GPS", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-            return [rez_cmp_local_custom_drawable_11824933295158922413, rez_cmp_local_text_label, rez_cmp_local_text_value] as Array<WatchUi.Drawable>;
-        }
+            var rez_cmp_local_text_bat = new WatchUi.Text({:identifier=>"bat", :color=>Graphics.COLOR_GREEN, :locX=>155, :locY=>230, :text=>"BAT", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-        function BottomLeftLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_custom_drawable_16380678501279751870 = new Background();
-
-            var rez_cmp_local_text_label = new WatchUi.Text({:identifier=>"label", :color=>Graphics.COLOR_LT_GRAY, :locX=>95, :locY=>10, :justification=>Graphics.TEXT_JUSTIFY_RIGHT, :font=>Graphics.FONT_TINY});
-
-            var rez_cmp_local_text_value = new WatchUi.Text({:identifier=>"value", :color=>Graphics.COLOR_WHITE, :locX=>95, :locY=>27, :justification=>Graphics.TEXT_JUSTIFY_RIGHT, :font=>Graphics.FONT_LARGE});
-
-            return [rez_cmp_local_custom_drawable_16380678501279751870, rez_cmp_local_text_label, rez_cmp_local_text_value] as Array<WatchUi.Drawable>;
-        }
-
-        function BottomRightLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var rez_cmp_local_custom_drawable_16187860511068497434 = new Background();
-
-            var rez_cmp_local_text_label = new WatchUi.Text({:identifier=>"label", :color=>Graphics.COLOR_LT_GRAY, :locX=>14, :locY=>10, :justification=>Graphics.TEXT_JUSTIFY_LEFT, :font=>Graphics.FONT_TINY});
-
-            var rez_cmp_local_text_value = new WatchUi.Text({:identifier=>"value", :color=>Graphics.COLOR_WHITE, :locX=>14, :locY=>27, :justification=>Graphics.TEXT_JUSTIFY_LEFT, :font=>Graphics.FONT_LARGE});
-
-            return [rez_cmp_local_custom_drawable_16187860511068497434, rez_cmp_local_text_label, rez_cmp_local_text_value] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_custom_drawable_11939594661139614796, rez_cmp_local_custom_drawable_83741574912206153191, rez_cmp_local_custom_drawable_11824933295158922413, rez_cmp_local_text_pace_vspeed, rez_cmp_local_text_timer, rez_cmp_local_text_distance, rez_cmp_local_text_ascent, rez_cmp_local_text_descent, rez_cmp_local_text_time_alt_hdg, rez_cmp_local_text_pos, rez_cmp_local_text_gps, rez_cmp_local_text_bat] as Array<WatchUi.Drawable>;
         }
     } // Layouts
 
     module Strings {
-        (:initialized) var label as ResourceId;
+        (:initialized) var ColorLtGray as ResourceId;
+        (:initialized) var ColorBlue as ResourceId;
+        (:initialized) var TimerColorTitle as ResourceId;
+        (:initialized) var ColorDkGreen as ResourceId;
+        (:initialized) var ColorYellow as ResourceId;
         (:initialized) var AppName as ResourceId;
+        (:initialized) var PosColorTitle as ResourceId;
+        (:initialized) var LayoutColorPrompt as ResourceId;
+        (:initialized) var ColorRed as ResourceId;
+        (:initialized) var ShowSpeedTitle as ResourceId;
+        (:initialized) var ShowAltTitle as ResourceId;
+        (:initialized) var DescentColorTitle as ResourceId;
+        (:initialized) var AscentColorTitle as ResourceId;
+        (:initialized) var DistanceColorTitle as ResourceId;
+        (:initialized) var BgColorTitle as ResourceId;
+        (:initialized) var ShowTimeTitle as ResourceId;
+        (:initialized) var DataGroupTitle as ResourceId;
+        (:initialized) var ColorPink as ResourceId;
+        (:initialized) var ColorWhite as ResourceId;
+        (:initialized) var ColorGreen as ResourceId;
+        (:initialized) var ColorTransparent as ResourceId;
+        (:initialized) var AppVersionTitle as ResourceId;
+        (:initialized) var ColorGroupTitle as ResourceId;
+        (:initialized) var ColorDkBlue as ResourceId;
+        (:initialized) var ColorDkGray as ResourceId;
+        (:initialized) var LayoutColorTitle as ResourceId;
+        (:initialized) var ColorBlack as ResourceId;
+        (:initialized) var ColorDkRed as ResourceId;
+        (:initialized) var ShowHdgTitle as ResourceId;
+        (:initialized) var ColorOrange as ResourceId;
+        (:initialized) var ShowVspeedTitle as ResourceId;
+        (:initialized) var TimeColorTitle as ResourceId;
+        (:initialized) var ShowPaceTitle as ResourceId;
+        (:initialized) var PaceColorTitle as ResourceId;
+        (:initialized) var ColorPurple as ResourceId;
     } // Strings
 
     module Styles {
