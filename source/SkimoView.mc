@@ -133,11 +133,13 @@ class SkimoView extends WatchUi.DataField {
             var part1, part2;
             
             if(mShowPace){
-                if(pace == null){
+                if(pace == null || pace > 59.9){
                     part1 = "--/km";
                 }
                 else{
-                    part1 = format("$1$/km", [pace.format("%2.2f")]);
+                    var min = Math.floor(pace) as Number;
+                    var sec = Math.floor((pace - min)*60);
+                    part1 = format("$1$'$2$/km", [min.format("%2d"), sec.format("%02d")]);
                 }
             }else{
                 part1 = "";

@@ -137,73 +137,73 @@
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\Drawables\\Layout.mc" id="26" lineNum="34" parent="globals/Layout" pc="268436933" symbol="draw"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\Drawables\\Layout.mc" id="26" lineNum="35" parent="globals/Layout" pc="268436957" symbol="draw"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\Drawables\\Layout.mc" id="26" lineNum="36" parent="globals/Layout" pc="268436981" symbol="draw"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="411" parent="globals/SkimoView" pc="268437012" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="413" parent="globals/SkimoView" pc="268437014" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="414" parent="globals/SkimoView" pc="268437038" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="415" parent="globals/SkimoView" pc="268437062" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="416" parent="globals/SkimoView" pc="268437086" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="417" parent="globals/SkimoView" pc="268437110" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="418" parent="globals/SkimoView" pc="268437134" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="419" parent="globals/SkimoView" pc="268437158" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="420" parent="globals/SkimoView" pc="268437182" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="422" parent="globals/SkimoView" pc="268437206" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="423" parent="globals/SkimoView" pc="268437230" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="424" parent="globals/SkimoView" pc="268437254" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="425" parent="globals/SkimoView" pc="268437278" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="426" parent="globals/SkimoView" pc="268437302" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="427" parent="globals/SkimoView" pc="268437326" symbol="getSettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="234" parent="globals/SkimoView" pc="268437351" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="237" parent="globals/SkimoView" pc="268437354" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="238" parent="globals/SkimoView" pc="268437360" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="241" parent="globals/SkimoView" pc="268437372" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="242" parent="globals/SkimoView" pc="268437408" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="244" parent="globals/SkimoView" pc="268437420" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="245" parent="globals/SkimoView" pc="268437424" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="246" parent="globals/SkimoView" pc="268437450" symbol="distanceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="331" parent="globals/SkimoView" pc="268437473" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="334" parent="globals/SkimoView" pc="268437476" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="335" parent="globals/SkimoView" pc="268437482" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="337" parent="globals/SkimoView" pc="268437493" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="338" parent="globals/SkimoView" pc="268437501" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="340" parent="globals/SkimoView" pc="268437513" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="341" parent="globals/SkimoView" pc="268437521" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="344" parent="globals/SkimoView" pc="268437533" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="347" parent="globals/SkimoView" pc="268437547" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="348" parent="globals/SkimoView" pc="268437551" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="349" parent="globals/SkimoView" pc="268437577" symbol="batColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="202" parent="globals/SkimoView" pc="268437600" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="205" parent="globals/SkimoView" pc="268437603" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="206" parent="globals/SkimoView" pc="268437609" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="209" parent="globals/SkimoView" pc="268437621" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="210" parent="globals/SkimoView" pc="268437657" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="212" parent="globals/SkimoView" pc="268437669" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="213" parent="globals/SkimoView" pc="268437673" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="214" parent="globals/SkimoView" pc="268437699" symbol="ascentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="176" parent="globals/SkimoView" pc="268437722" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="179" parent="globals/SkimoView" pc="268437725" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="180" parent="globals/SkimoView" pc="268437731" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="183" parent="globals/SkimoView" pc="268437743" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="185" parent="globals/SkimoView" pc="268437750" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="186" parent="globals/SkimoView" pc="268437772" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="187" parent="globals/SkimoView" pc="268437801" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="189" parent="globals/SkimoView" pc="268437830" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="190" parent="globals/SkimoView" pc="268437837" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="193" parent="globals/SkimoView" pc="268437910" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="195" parent="globals/SkimoView" pc="268437963" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="196" parent="globals/SkimoView" pc="268437975" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="197" parent="globals/SkimoView" pc="268437979" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="198" parent="globals/SkimoView" pc="268438005" symbol="timerString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="312" parent="globals/SkimoView" pc="268438028" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="315" parent="globals/SkimoView" pc="268438031" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="316" parent="globals/SkimoView" pc="268438037" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="318" parent="globals/SkimoView" pc="268438049" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="319" parent="globals/SkimoView" pc="268438058" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="320" parent="globals/SkimoView" pc="268438064" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="321" parent="globals/SkimoView" pc="268438071" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="323" parent="globals/SkimoView" pc="268438124" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="325" parent="globals/SkimoView" pc="268438136" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="326" parent="globals/SkimoView" pc="268438140" symbol="positionString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="327" parent="globals/SkimoView" pc="268438166" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="413" parent="globals/SkimoView" pc="268437012" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="415" parent="globals/SkimoView" pc="268437014" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="416" parent="globals/SkimoView" pc="268437038" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="417" parent="globals/SkimoView" pc="268437062" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="418" parent="globals/SkimoView" pc="268437086" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="419" parent="globals/SkimoView" pc="268437110" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="420" parent="globals/SkimoView" pc="268437134" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="421" parent="globals/SkimoView" pc="268437158" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="422" parent="globals/SkimoView" pc="268437182" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="424" parent="globals/SkimoView" pc="268437206" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="425" parent="globals/SkimoView" pc="268437230" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="426" parent="globals/SkimoView" pc="268437254" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="427" parent="globals/SkimoView" pc="268437278" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="428" parent="globals/SkimoView" pc="268437302" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="27" lineNum="429" parent="globals/SkimoView" pc="268437326" symbol="getSettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="236" parent="globals/SkimoView" pc="268437351" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="239" parent="globals/SkimoView" pc="268437354" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="240" parent="globals/SkimoView" pc="268437360" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="243" parent="globals/SkimoView" pc="268437372" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="244" parent="globals/SkimoView" pc="268437408" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="246" parent="globals/SkimoView" pc="268437420" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="247" parent="globals/SkimoView" pc="268437424" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="28" lineNum="248" parent="globals/SkimoView" pc="268437450" symbol="distanceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="333" parent="globals/SkimoView" pc="268437473" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="336" parent="globals/SkimoView" pc="268437476" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="337" parent="globals/SkimoView" pc="268437482" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="339" parent="globals/SkimoView" pc="268437493" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="340" parent="globals/SkimoView" pc="268437501" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="342" parent="globals/SkimoView" pc="268437513" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="343" parent="globals/SkimoView" pc="268437521" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="346" parent="globals/SkimoView" pc="268437533" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="349" parent="globals/SkimoView" pc="268437547" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="350" parent="globals/SkimoView" pc="268437551" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="29" lineNum="351" parent="globals/SkimoView" pc="268437577" symbol="batColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="204" parent="globals/SkimoView" pc="268437600" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="207" parent="globals/SkimoView" pc="268437603" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="208" parent="globals/SkimoView" pc="268437609" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="211" parent="globals/SkimoView" pc="268437621" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="212" parent="globals/SkimoView" pc="268437657" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="214" parent="globals/SkimoView" pc="268437669" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="215" parent="globals/SkimoView" pc="268437673" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="30" lineNum="216" parent="globals/SkimoView" pc="268437699" symbol="ascentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="178" parent="globals/SkimoView" pc="268437722" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="181" parent="globals/SkimoView" pc="268437725" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="182" parent="globals/SkimoView" pc="268437731" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="185" parent="globals/SkimoView" pc="268437743" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="187" parent="globals/SkimoView" pc="268437750" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="188" parent="globals/SkimoView" pc="268437772" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="189" parent="globals/SkimoView" pc="268437801" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="191" parent="globals/SkimoView" pc="268437830" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="192" parent="globals/SkimoView" pc="268437837" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="195" parent="globals/SkimoView" pc="268437910" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="197" parent="globals/SkimoView" pc="268437963" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="198" parent="globals/SkimoView" pc="268437975" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="199" parent="globals/SkimoView" pc="268437979" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="31" lineNum="200" parent="globals/SkimoView" pc="268438005" symbol="timerString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="314" parent="globals/SkimoView" pc="268438028" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="317" parent="globals/SkimoView" pc="268438031" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="318" parent="globals/SkimoView" pc="268438037" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="320" parent="globals/SkimoView" pc="268438049" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="321" parent="globals/SkimoView" pc="268438058" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="322" parent="globals/SkimoView" pc="268438064" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="323" parent="globals/SkimoView" pc="268438071" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="325" parent="globals/SkimoView" pc="268438124" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="327" parent="globals/SkimoView" pc="268438136" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="328" parent="globals/SkimoView" pc="268438140" symbol="positionString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="32" lineNum="329" parent="globals/SkimoView" pc="268438166" symbol="positionString"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="57" parent="globals/SkimoView" pc="268438189" symbol="compute"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="59" parent="globals/SkimoView" pc="268438192" symbol="compute"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="60" parent="globals/SkimoView" pc="268438195" symbol="compute"/>
@@ -241,135 +241,137 @@
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="99" parent="globals/SkimoView" pc="268438617" symbol="compute"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="100" parent="globals/SkimoView" pc="268438634" symbol="compute"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="33" lineNum="101" parent="globals/SkimoView" pc="268438651" symbol="compute"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="250" parent="globals/SkimoView" pc="268438669" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="256" parent="globals/SkimoView" pc="268438672" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="257" parent="globals/SkimoView" pc="268438680" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="258" parent="globals/SkimoView" pc="268438705" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="261" parent="globals/SkimoView" pc="268438771" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="265" parent="globals/SkimoView" pc="268438778" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="266" parent="globals/SkimoView" pc="268438786" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="267" parent="globals/SkimoView" pc="268438792" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="270" parent="globals/SkimoView" pc="268438802" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="273" parent="globals/SkimoView" pc="268438842" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="276" parent="globals/SkimoView" pc="268438849" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="277" parent="globals/SkimoView" pc="268438857" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="278" parent="globals/SkimoView" pc="268438863" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="281" parent="globals/SkimoView" pc="268438873" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="282" parent="globals/SkimoView" pc="268438880" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="284" parent="globals/SkimoView" pc="268438891" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="287" parent="globals/SkimoView" pc="268438930" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="290" parent="globals/SkimoView" pc="268438937" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="291" parent="globals/SkimoView" pc="268438945" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="292" parent="globals/SkimoView" pc="268438951" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="295" parent="globals/SkimoView" pc="268438961" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="298" parent="globals/SkimoView" pc="268439001" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="302" parent="globals/SkimoView" pc="268439008" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="304" parent="globals/SkimoView" pc="268439047" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="306" parent="globals/SkimoView" pc="268439059" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="307" parent="globals/SkimoView" pc="268439063" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="308" parent="globals/SkimoView" pc="268439089" symbol="infoString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="218" parent="globals/SkimoView" pc="268439112" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="221" parent="globals/SkimoView" pc="268439115" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="222" parent="globals/SkimoView" pc="268439121" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="225" parent="globals/SkimoView" pc="268439133" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="226" parent="globals/SkimoView" pc="268439169" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="228" parent="globals/SkimoView" pc="268439181" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="229" parent="globals/SkimoView" pc="268439185" symbol="descentString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="230" parent="globals/SkimoView" pc="268439211" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="252" parent="globals/SkimoView" pc="268438669" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="258" parent="globals/SkimoView" pc="268438672" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="259" parent="globals/SkimoView" pc="268438680" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="260" parent="globals/SkimoView" pc="268438705" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="263" parent="globals/SkimoView" pc="268438771" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="267" parent="globals/SkimoView" pc="268438778" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="268" parent="globals/SkimoView" pc="268438786" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="269" parent="globals/SkimoView" pc="268438792" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="272" parent="globals/SkimoView" pc="268438802" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="275" parent="globals/SkimoView" pc="268438842" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="278" parent="globals/SkimoView" pc="268438849" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="279" parent="globals/SkimoView" pc="268438857" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="280" parent="globals/SkimoView" pc="268438863" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="283" parent="globals/SkimoView" pc="268438873" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="284" parent="globals/SkimoView" pc="268438880" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="286" parent="globals/SkimoView" pc="268438891" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="289" parent="globals/SkimoView" pc="268438930" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="292" parent="globals/SkimoView" pc="268438937" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="293" parent="globals/SkimoView" pc="268438945" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="294" parent="globals/SkimoView" pc="268438951" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="297" parent="globals/SkimoView" pc="268438961" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="300" parent="globals/SkimoView" pc="268439001" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="304" parent="globals/SkimoView" pc="268439008" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="306" parent="globals/SkimoView" pc="268439047" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="308" parent="globals/SkimoView" pc="268439059" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="309" parent="globals/SkimoView" pc="268439063" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="34" lineNum="310" parent="globals/SkimoView" pc="268439089" symbol="infoString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="220" parent="globals/SkimoView" pc="268439112" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="223" parent="globals/SkimoView" pc="268439115" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="224" parent="globals/SkimoView" pc="268439121" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="227" parent="globals/SkimoView" pc="268439133" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="228" parent="globals/SkimoView" pc="268439169" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="230" parent="globals/SkimoView" pc="268439181" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="231" parent="globals/SkimoView" pc="268439185" symbol="descentString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="35" lineNum="232" parent="globals/SkimoView" pc="268439211" symbol="descentString"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="36" lineNum="49" parent="globals/SkimoView" pc="268439234" symbol="onLayout"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="36" lineNum="50" parent="globals/SkimoView" pc="268439236" symbol="onLayout"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="430" parent="globals/SkimoView" pc="268439279" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="431" parent="globals/SkimoView" pc="268439281" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="432" parent="globals/SkimoView" pc="268439317" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="433" parent="globals/SkimoView" pc="268439353" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="434" parent="globals/SkimoView" pc="268439389" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="435" parent="globals/SkimoView" pc="268439425" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="436" parent="globals/SkimoView" pc="268439461" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="437" parent="globals/SkimoView" pc="268439497" symbol="applySettings"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="353" parent="globals/SkimoView" pc="268439534" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="356" parent="globals/SkimoView" pc="268439537" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="357" parent="globals/SkimoView" pc="268439543" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="359" parent="globals/SkimoView" pc="268439554" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="360" parent="globals/SkimoView" pc="268439562" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="362" parent="globals/SkimoView" pc="268439574" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="363" parent="globals/SkimoView" pc="268439582" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="366" parent="globals/SkimoView" pc="268439594" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="369" parent="globals/SkimoView" pc="268439608" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="370" parent="globals/SkimoView" pc="268439612" symbol="gpsColor"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="371" parent="globals/SkimoView" pc="268439638" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="432" parent="globals/SkimoView" pc="268439279" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="433" parent="globals/SkimoView" pc="268439281" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="434" parent="globals/SkimoView" pc="268439317" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="435" parent="globals/SkimoView" pc="268439353" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="436" parent="globals/SkimoView" pc="268439389" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="437" parent="globals/SkimoView" pc="268439425" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="438" parent="globals/SkimoView" pc="268439461" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="37" lineNum="439" parent="globals/SkimoView" pc="268439497" symbol="applySettings"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="355" parent="globals/SkimoView" pc="268439534" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="358" parent="globals/SkimoView" pc="268439537" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="359" parent="globals/SkimoView" pc="268439543" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="361" parent="globals/SkimoView" pc="268439554" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="362" parent="globals/SkimoView" pc="268439562" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="364" parent="globals/SkimoView" pc="268439574" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="365" parent="globals/SkimoView" pc="268439582" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="368" parent="globals/SkimoView" pc="268439594" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="371" parent="globals/SkimoView" pc="268439608" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="372" parent="globals/SkimoView" pc="268439612" symbol="gpsColor"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="38" lineNum="373" parent="globals/SkimoView" pc="268439638" symbol="gpsColor"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="130" parent="globals/SkimoView" pc="268439661" symbol="paceString"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="135" parent="globals/SkimoView" pc="268439664" symbol="paceString"/>
         <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="136" parent="globals/SkimoView" pc="268439672" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="137" parent="globals/SkimoView" pc="268439678" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="140" parent="globals/SkimoView" pc="268439688" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="143" parent="globals/SkimoView" pc="268439728" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="145" parent="globals/SkimoView" pc="268439735" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="146" parent="globals/SkimoView" pc="268439743" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="147" parent="globals/SkimoView" pc="268439749" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="150" parent="globals/SkimoView" pc="268439759" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="153" parent="globals/SkimoView" pc="268439799" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="156" parent="globals/SkimoView" pc="268439806" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="157" parent="globals/SkimoView" pc="268439822" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="159" parent="globals/SkimoView" pc="268439840" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="160" parent="globals/SkimoView" pc="268439848" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="162" parent="globals/SkimoView" pc="268439857" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="163" parent="globals/SkimoView" pc="268439865" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="166" parent="globals/SkimoView" pc="268439874" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="170" parent="globals/SkimoView" pc="268439889" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="171" parent="globals/SkimoView" pc="268439893" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="172" parent="globals/SkimoView" pc="268439919" symbol="paceString"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="42" parent="globals/SkimoView" pc="268439942" symbol="initialize"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="43" parent="globals/SkimoView" pc="268439944" symbol="initialize"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="44" parent="globals/SkimoView" pc="268439956" symbol="initialize"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="375" parent="globals/SkimoView" pc="268439964" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="378" parent="globals/SkimoView" pc="268439967" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="379" parent="globals/SkimoView" pc="268439973" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="382" parent="globals/SkimoView" pc="268439981" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="383" parent="globals/SkimoView" pc="268439993" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="385" parent="globals/SkimoView" pc="268439996" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="386" parent="globals/SkimoView" pc="268440015" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="387" parent="globals/SkimoView" pc="268440024" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="390" parent="globals/SkimoView" pc="268440040" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="391" parent="globals/SkimoView" pc="268440060" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="394" parent="globals/SkimoView" pc="268440086" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="395" parent="globals/SkimoView" pc="268440101" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="397" parent="globals/SkimoView" pc="268440135" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="399" parent="globals/SkimoView" pc="268440151" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="400" parent="globals/SkimoView" pc="268440160" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="401" parent="globals/SkimoView" pc="268440169" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="403" parent="globals/SkimoView" pc="268440178" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="404" parent="globals/SkimoView" pc="268440190" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="405" parent="globals/SkimoView" pc="268440194" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="406" parent="globals/SkimoView" pc="268440220" symbol="getVspeed"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="107" parent="globals/SkimoView" pc="268440239" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="109" parent="globals/SkimoView" pc="268440241" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="110" parent="globals/SkimoView" pc="268440249" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="111" parent="globals/SkimoView" pc="268440256" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="114" parent="globals/SkimoView" pc="268440266" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="115" parent="globals/SkimoView" pc="268440302" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="116" parent="globals/SkimoView" pc="268440338" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="117" parent="globals/SkimoView" pc="268440374" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="118" parent="globals/SkimoView" pc="268440410" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="119" parent="globals/SkimoView" pc="268440446" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="120" parent="globals/SkimoView" pc="268440482" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="121" parent="globals/SkimoView" pc="268440518" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="122" parent="globals/SkimoView" pc="268440554" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="125" parent="globals/SkimoView" pc="268440590" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="127" parent="globals/SkimoView" pc="268440610" symbol="onUpdate"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="13" parent="globals/Rez/Layouts" pc="268440619" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="14" parent="globals/Rez/Layouts" pc="268440630" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="16" parent="globals/Rez/Layouts" pc="268440654" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="18" parent="globals/Rez/Layouts" pc="268440718" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="20" parent="globals/Rez/Layouts" pc="268440781" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="22" parent="globals/Rez/Layouts" pc="268440874" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="24" parent="globals/Rez/Layouts" pc="268440956" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="26" parent="globals/Rez/Layouts" pc="268441040" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="28" parent="globals/Rez/Layouts" pc="268441123" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="30" parent="globals/Rez/Layouts" pc="268441208" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="32" parent="globals/Rez/Layouts" pc="268441292" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="34" parent="globals/Rez/Layouts" pc="268441376" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="36" parent="globals/Rez/Layouts" pc="268441469" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="38" parent="globals/Rez/Layouts" pc="268441563" symbol="MainLayout"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="137" parent="globals/SkimoView" pc="268439689" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="140" parent="globals/SkimoView" pc="268439699" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="141" parent="globals/SkimoView" pc="268439715" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="142" parent="globals/SkimoView" pc="268439737" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="145" parent="globals/SkimoView" pc="268439793" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="147" parent="globals/SkimoView" pc="268439800" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="148" parent="globals/SkimoView" pc="268439808" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="149" parent="globals/SkimoView" pc="268439814" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="152" parent="globals/SkimoView" pc="268439824" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="155" parent="globals/SkimoView" pc="268439864" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="158" parent="globals/SkimoView" pc="268439871" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="159" parent="globals/SkimoView" pc="268439887" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="161" parent="globals/SkimoView" pc="268439905" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="162" parent="globals/SkimoView" pc="268439913" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="164" parent="globals/SkimoView" pc="268439922" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="165" parent="globals/SkimoView" pc="268439930" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="168" parent="globals/SkimoView" pc="268439939" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="172" parent="globals/SkimoView" pc="268439954" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="173" parent="globals/SkimoView" pc="268439958" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="39" lineNum="174" parent="globals/SkimoView" pc="268439984" symbol="paceString"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="42" parent="globals/SkimoView" pc="268440007" symbol="initialize"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="43" parent="globals/SkimoView" pc="268440009" symbol="initialize"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="40" lineNum="44" parent="globals/SkimoView" pc="268440021" symbol="initialize"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="377" parent="globals/SkimoView" pc="268440029" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="380" parent="globals/SkimoView" pc="268440032" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="381" parent="globals/SkimoView" pc="268440038" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="384" parent="globals/SkimoView" pc="268440046" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="385" parent="globals/SkimoView" pc="268440058" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="387" parent="globals/SkimoView" pc="268440061" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="388" parent="globals/SkimoView" pc="268440080" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="389" parent="globals/SkimoView" pc="268440089" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="392" parent="globals/SkimoView" pc="268440105" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="393" parent="globals/SkimoView" pc="268440125" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="396" parent="globals/SkimoView" pc="268440151" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="397" parent="globals/SkimoView" pc="268440166" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="399" parent="globals/SkimoView" pc="268440200" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="401" parent="globals/SkimoView" pc="268440216" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="402" parent="globals/SkimoView" pc="268440225" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="403" parent="globals/SkimoView" pc="268440234" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="405" parent="globals/SkimoView" pc="268440243" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="406" parent="globals/SkimoView" pc="268440255" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="407" parent="globals/SkimoView" pc="268440259" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="41" lineNum="408" parent="globals/SkimoView" pc="268440285" symbol="getVspeed"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="107" parent="globals/SkimoView" pc="268440304" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="109" parent="globals/SkimoView" pc="268440306" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="110" parent="globals/SkimoView" pc="268440314" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="111" parent="globals/SkimoView" pc="268440321" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="114" parent="globals/SkimoView" pc="268440331" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="115" parent="globals/SkimoView" pc="268440367" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="116" parent="globals/SkimoView" pc="268440403" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="117" parent="globals/SkimoView" pc="268440439" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="118" parent="globals/SkimoView" pc="268440475" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="119" parent="globals/SkimoView" pc="268440511" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="120" parent="globals/SkimoView" pc="268440547" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="121" parent="globals/SkimoView" pc="268440583" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="122" parent="globals/SkimoView" pc="268440619" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="125" parent="globals/SkimoView" pc="268440655" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\source\\SkimoView.mc" id="42" lineNum="127" parent="globals/SkimoView" pc="268440675" symbol="onUpdate"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="13" parent="globals/Rez/Layouts" pc="268440684" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="14" parent="globals/Rez/Layouts" pc="268440695" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="16" parent="globals/Rez/Layouts" pc="268440719" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="18" parent="globals/Rez/Layouts" pc="268440783" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="20" parent="globals/Rez/Layouts" pc="268440846" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="22" parent="globals/Rez/Layouts" pc="268440939" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="24" parent="globals/Rez/Layouts" pc="268441021" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="26" parent="globals/Rez/Layouts" pc="268441105" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="28" parent="globals/Rez/Layouts" pc="268441188" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="30" parent="globals/Rez/Layouts" pc="268441273" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="32" parent="globals/Rez/Layouts" pc="268441357" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="34" parent="globals/Rez/Layouts" pc="268441441" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="36" parent="globals/Rez/Layouts" pc="268441534" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\andre\\Documents\\@PROGRAMMI\\GARMIN\\Campi dati\\Skimo\\bin\\gen\\006-B4024-00\\source\\Rez.mcgen" id="43" lineNum="38" parent="globals/Rez/Layouts" pc="268441628" symbol="MainLayout"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
@@ -599,31 +601,33 @@
         <entry arg="true" endPc="268439278" name="dc" stackId="1" startPc="268439234"/>
         <entry arg="true" endPc="268439660" name="gps" stackId="1" startPc="268439534"/>
         <entry endPc="268439654" name="ex" stackId="2" startPc="268439608"/>
-        <entry arg="true" endPc="268439941" name="pace" stackId="1" startPc="268439661"/>
-        <entry arg="true" endPc="268439941" name="vspeed" stackId="2" startPc="268439661"/>
-        <entry endPc="268439882" name="part1" stackId="3" startPc="268439664"/>
-        <entry endPc="268439882" name="part2" stackId="4" startPc="268439664"/>
-        <entry endPc="268439935" name="ex" stackId="5" startPc="268439889"/>
-        <entry arg="true" endPc="268440238" name="currAlt" stackId="1" startPc="268439964"/>
-        <entry endPc="268440183" name="currVspeed" stackId="2" startPc="268439967"/>
-        <entry endPc="268440183" name="smoothedVspeed" stackId="3" startPc="268439967"/>
-        <entry endPc="268440183" name="currTime" stackId="4" startPc="268439967"/>
-        <entry endPc="268440183" name="mean" stackId="5" startPc="268439967"/>
-        <entry endPc="268440232" name="ex" stackId="6" startPc="268440190"/>
-        <entry arg="true" endPc="268440618" name="dc" stackId="1" startPc="268440239"/>
-        <entry arg="true" endPc="268441627" name="dc" stackId="1" startPc="268440619"/>
-        <entry endPc="268441627" name="rez_cmp_local_custom_drawable_11939594661139614796" stackId="2" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_custom_drawable_83741574912206153191" stackId="3" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_custom_drawable_11824933295158922413" stackId="4" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_pace_vspeed" stackId="5" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_timer" stackId="6" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_distance" stackId="7" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_ascent" stackId="8" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_descent" stackId="9" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_time_alt_hdg" stackId="10" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_pos" stackId="11" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_gps" stackId="12" startPc="268440630"/>
-        <entry endPc="268441627" name="rez_cmp_local_text_bat" stackId="13" startPc="268440630"/>
+        <entry arg="true" endPc="268440006" name="pace" stackId="1" startPc="268439661"/>
+        <entry arg="true" endPc="268440006" name="vspeed" stackId="2" startPc="268439661"/>
+        <entry endPc="268439947" name="part1" stackId="3" startPc="268439664"/>
+        <entry endPc="268439947" name="part2" stackId="4" startPc="268439664"/>
+        <entry endPc="268439789" name="min" stackId="5" startPc="268439699"/>
+        <entry endPc="268439789" name="sec" stackId="6" startPc="268439699"/>
+        <entry endPc="268440000" name="ex" stackId="7" startPc="268439954"/>
+        <entry arg="true" endPc="268440303" name="currAlt" stackId="1" startPc="268440029"/>
+        <entry endPc="268440248" name="currVspeed" stackId="2" startPc="268440032"/>
+        <entry endPc="268440248" name="smoothedVspeed" stackId="3" startPc="268440032"/>
+        <entry endPc="268440248" name="currTime" stackId="4" startPc="268440032"/>
+        <entry endPc="268440248" name="mean" stackId="5" startPc="268440032"/>
+        <entry endPc="268440297" name="ex" stackId="6" startPc="268440255"/>
+        <entry arg="true" endPc="268440683" name="dc" stackId="1" startPc="268440304"/>
+        <entry arg="true" endPc="268441692" name="dc" stackId="1" startPc="268440684"/>
+        <entry endPc="268441692" name="rez_cmp_local_custom_drawable_11939594661139614796" stackId="2" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_custom_drawable_83741574912206153191" stackId="3" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_custom_drawable_11824933295158922413" stackId="4" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_pace_vspeed" stackId="5" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_timer" stackId="6" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_distance" stackId="7" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_ascent" stackId="8" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_descent" stackId="9" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_time_alt_hdg" stackId="10" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_pos" stackId="11" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_gps" stackId="12" startPc="268440695"/>
+        <entry endPc="268441692" name="rez_cmp_local_text_bat" stackId="13" startPc="268440695"/>
     </localVars>
     <deviceInfo deviceVersion="5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9" partNumber="006-B4024-00"/>
     <annotations>
@@ -828,23 +832,23 @@
             <param id="gps"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="protected" endPc="268439941" name="paceString" parent="SkimoView" startPc="268439661">
+        <functionEntry accessMode="protected" endPc="268440006" name="paceString" parent="SkimoView" startPc="268439661">
             <param id="pace"/>
             <param id="vspeed"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439963" name="initialize" parent="SkimoView" startPc="268439942">
+        <functionEntry accessMode="public" endPc="268440028" name="initialize" parent="SkimoView" startPc="268440007">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="protected" endPc="268440238" name="getVspeed" parent="SkimoView" startPc="268439964">
+        <functionEntry accessMode="protected" endPc="268440303" name="getVspeed" parent="SkimoView" startPc="268440029">
             <param id="currAlt"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268440618" name="onUpdate" parent="SkimoView" startPc="268440239">
+        <functionEntry accessMode="public" endPc="268440683" name="onUpdate" parent="SkimoView" startPc="268440304">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441627" name="MainLayout" parent="Layouts" startPc="268440619">
+        <functionEntry accessMode="public" endPc="268441692" name="MainLayout" parent="Layouts" startPc="268440684">
             <param id="dc"/>
             <documentation/>
         </functionEntry>

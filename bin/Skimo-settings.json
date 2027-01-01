@@ -601,7 +601,7 @@
       }, {
         "key" : "show-time",
         "valueType" : "boolean",
-        "defaultValue" : false,
+        "defaultValue" : true,
         "configTitle" : "ShowTimeTitle",
         "configPrompt" : null,
         "configType" : "boolean",
@@ -616,7 +616,7 @@
       }, {
         "key" : "show-alt",
         "valueType" : "boolean",
-        "defaultValue" : false,
+        "defaultValue" : true,
         "configTitle" : "ShowAltTitle",
         "configPrompt" : null,
         "configType" : "boolean",
@@ -631,7 +631,7 @@
       }, {
         "key" : "show-hdg",
         "valueType" : "boolean",
-        "defaultValue" : false,
+        "defaultValue" : true,
         "configTitle" : "ShowHdgTitle",
         "configPrompt" : null,
         "configType" : "boolean",
@@ -646,7 +646,7 @@
       }, {
         "key" : "show-speed",
         "valueType" : "boolean",
-        "defaultValue" : false,
+        "defaultValue" : true,
         "configTitle" : "ShowSpeedTitle",
         "configPrompt" : null,
         "configType" : "boolean",

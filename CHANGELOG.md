@@ -1,5 +1,8 @@
 # Changelog
 
+v1.0.1 - 2027/01/01
+- Pace format fixed
+
 v1.0.0 - 2026/12/31
 - Added current speed in the info
 - More settings
