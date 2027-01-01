@@ -1,5 +1,8 @@
 # Changelog
 
+v1.1.0 - 2027/01/01
+- New devices added
+
 v1.0.1 - 2027/01/01
 - Pace format fixed
 
