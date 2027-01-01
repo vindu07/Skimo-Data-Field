@@ -11,13 +11,15 @@ module Rez {
 
     module Layouts {
         function MainLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
+
             var rez_cmp_local_custom_drawable_11939594661139614796 = new Background();
 
-            var rez_cmp_local_custom_drawable_83741574912206153191 = new Heartrate({:x=>130, :y=>130, :inRadius=>125, :outRadius=>130});
+            var rez_cmp_local_custom_drawable_83741574912206153191 = new Heartrate({:x=>130, :y=>130, :textPos=>20, :inRadius=>125, :outRadius=>130});
 
             var rez_cmp_local_custom_drawable_11824933295158922413 = new Layout({:thickness=>3, :y1=>85, :y2=>165, :x1=>130});
 
-            var rez_cmp_local_text_pace_vspeed = new WatchUi.Text({:identifier=>"pace_vspeed", :color=>Graphics.COLOR_WHITE, :locX=>(dc.getWidth() * 0.5), :locY=>60, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
+            var rez_cmp_local_text_pace_vspeed = new WatchUi.Text({:identifier=>"pace_vspeed", :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>60, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
             var rez_cmp_local_text_timer = new WatchUi.Text({:identifier=>"timer", :color=>Graphics.COLOR_BLUE, :locX=>65, :locY=>90, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
 
@@ -27,9 +29,9 @@ module Rez {
 
             var rez_cmp_local_text_descent = new WatchUi.Text({:identifier=>"descent", :color=>Graphics.COLOR_WHITE, :locX=>195, :locY=>130, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_TINY});
 
-            var rez_cmp_local_text_time_alt_hdg = new WatchUi.Text({:identifier=>"time_alt_hdg", :color=>Graphics.COLOR_WHITE, :locX=>130, :locY=>175, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
+            var rez_cmp_local_text_time_alt_hdg = new WatchUi.Text({:identifier=>"time_alt_hdg", :color=>Graphics.COLOR_WHITE, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>175, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
-            var rez_cmp_local_text_pos = new WatchUi.Text({:identifier=>"pos", :color=>Graphics.COLOR_LT_GRAY, :locX=>130, :locY=>200, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
+            var rez_cmp_local_text_pos = new WatchUi.Text({:identifier=>"pos", :color=>Graphics.COLOR_LT_GRAY, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>200, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 
             var rez_cmp_local_text_gps = new WatchUi.Text({:identifier=>"gps", :color=>Graphics.COLOR_BLUE, :locX=>105, :locY=>230, :text=>"GPS", :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_XTINY});
 

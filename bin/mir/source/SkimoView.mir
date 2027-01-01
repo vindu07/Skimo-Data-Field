@@ -2380,181 +2380,184 @@ C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_
         symbol [ getTimer %tmp.7 384 34 42 ];
         %tmp.7 = getv function %tmp.6 :getTimer;
         %tmp.8 = invoke %tmp.6 %tmp.7();
-        lputv %currTime.3 %tmp.8;
+        symbol [ toFloat %tmp.9 384 45 52 ];
+        %tmp.9 = getv function %tmp.8 :toFloat;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        lputv %currTime.3 %tmp.10;
         symbol [ currTime %currTime.3 384 16 24 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 385 12 ]
         [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_11_406_8_start" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_11_406_8_stop" ]
         %mean.4 = local;
         symbol [ mean %mean.4 385 16 20 ];
-        %tmp.9 = 0;
-        lputv %mean.4 %tmp.9;
+        %tmp.11 = 0;
+        lputv %mean.4 %tmp.11;
         symbol [ mean %mean.4 385 16 20 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 387 12 ]
-        %tmp.10 = lgetv %currAlt;
-        symbol [ currAlt %tmp.10 387 27 34 ];
-        %tmp.11 = as %tmp.10 Float;
-        symbol [ Float %tmp.11 387 38 43 ];
-        symbol [ mLastAlt %tmp.13 387 48 56 ];
-        %tmp.13 = getv ? :mLastAlt;
-        %tmp.14 = as %tmp.13 Float;
-        symbol [ Float %tmp.14 387 60 65 ];
-        %tmp.15 = sub %tmp.11 %tmp.14;
-        %tmp.16 = lgetv %currTime.3;
-        symbol [ currTime %tmp.16 387 70 78 ];
-        %tmp.17 = as %tmp.16 Float;
-        symbol [ Float %tmp.17 387 82 87 ];
-        symbol [ mLastTime %tmp.19 387 92 101 ];
-        %tmp.19 = getv ? :mLastTime;
-        %tmp.20 = as %tmp.19 Float;
-        symbol [ Float %tmp.20 387 105 110 ];
-        %tmp.21 = sub %tmp.17 %tmp.20;
-        %tmp.22 = div %tmp.15 %tmp.21;
-        lputv %currVspeed.1 %tmp.22;
+        %tmp.12 = lgetv %currAlt;
+        symbol [ currAlt %tmp.12 387 27 34 ];
+        %tmp.13 = as %tmp.12 Float;
+        symbol [ Float %tmp.13 387 38 43 ];
+        symbol [ mLastAlt %tmp.15 387 48 56 ];
+        %tmp.15 = getv ? :mLastAlt;
+        %tmp.16 = as %tmp.15 Float;
+        symbol [ Float %tmp.16 387 60 65 ];
+        %tmp.17 = sub %tmp.13 %tmp.16;
+        %tmp.18 = lgetv %currTime.3;
+        symbol [ currTime %tmp.18 387 70 78 ];
+        %tmp.19 = as %tmp.18 Float;
+        symbol [ Float %tmp.19 387 82 87 ];
+        symbol [ mLastTime %tmp.21 387 92 101 ];
+        %tmp.21 = getv ? :mLastTime;
+        %tmp.22 = as %tmp.21 Float;
+        symbol [ Float %tmp.22 387 105 110 ];
+        %tmp.23 = sub %tmp.19 %tmp.22;
+        %tmp.24 = div %tmp.17 %tmp.23;
+        lputv %currVspeed.1 %tmp.24;
         symbol [ currVspeed %currVspeed.1 387 12 22 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 388 12 ]
-        %tmp.23 = lgetv %currVspeed.1;
-        symbol [ currVspeed %tmp.23 388 12 22 ];
-        %tmp.24 = 1000;
-        %tmp.25 = 3600;
-        %tmp.26 = mul %tmp.24 %tmp.25;
-        %tmp.27 = mul %tmp.23 %tmp.26;
-        lputv %currVspeed.1 %tmp.27;
+        %tmp.25 = lgetv %currVspeed.1;
+        symbol [ currVspeed %tmp.25 388 12 22 ];
+        %tmp.26 = 1000;
+        %tmp.27 = 3600;
+        %tmp.28 = mul %tmp.26 %tmp.27;
+        %tmp.29 = mul %tmp.25 %tmp.28;
+        lputv %currVspeed.1 %tmp.29;
         symbol [ currVspeed %currVspeed.1 388 12 22 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 389 12 ]
-        %tmp.28 = self;
-        symbol [ self %tmp.28 389 12 16 ];
-        symbol [ mVspeedArr %tmp.29 389 17 27 ];
-        %tmp.29 = getv %tmp.28 :mVspeedArr;
-        symbol [ add %tmp.30 389 28 31 ];
-        %tmp.30 = getv function %tmp.29 :add;
-        %tmp.31 = lgetv %currVspeed.1;
-        symbol [ currVspeed %tmp.31 389 32 42 ];
-        invoke %tmp.29 %tmp.30(%tmp.31);
+        %tmp.30 = self;
+        symbol [ self %tmp.30 389 12 16 ];
+        symbol [ mVspeedArr %tmp.31 389 17 27 ];
+        %tmp.31 = getv %tmp.30 :mVspeedArr;
+        symbol [ add %tmp.32 389 28 31 ];
+        %tmp.32 = getv function %tmp.31 :add;
+        %tmp.33 = lgetv %currVspeed.1;
+        symbol [ currVspeed %tmp.33 389 32 42 ];
+        invoke %tmp.31 %tmp.32(%tmp.33);
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 392 12 ]
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_stmt:
-        %tmp.32 = self;
-        symbol [ self %tmp.32 392 15 19 ];
-        symbol [ mVspeedArr %tmp.33 392 20 30 ];
-        %tmp.33 = getv %tmp.32 :mVspeedArr;
-        symbol [ size %tmp.34 392 31 35 ];
-        %tmp.34 = getv function %tmp.33 :size;
-        %tmp.35 = invoke %tmp.33 %tmp.34();
-        symbol [ mWindowSize %tmp.37 392 40 51 ];
-        %tmp.37 = getv ? :mWindowSize;
-        %tmp.38 = gt %tmp.35 %tmp.37;
-        bf %tmp.38 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_end;
+        %tmp.34 = self;
+        symbol [ self %tmp.34 392 15 19 ];
+        symbol [ mVspeedArr %tmp.35 392 20 30 ];
+        %tmp.35 = getv %tmp.34 :mVspeedArr;
+        symbol [ size %tmp.36 392 31 35 ];
+        %tmp.36 = getv function %tmp.35 :size;
+        %tmp.37 = invoke %tmp.35 %tmp.36();
+        symbol [ mWindowSize %tmp.39 392 40 51 ];
+        %tmp.39 = getv ? :mWindowSize;
+        %tmp.40 = gt %tmp.37 %tmp.39;
+        bf %tmp.40 @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_end;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_true:
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_52_394_12_start:
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 393 16 ]
         symbol [ self %self 393 16 20 ];
-        %tmp.39 = self;
-        symbol [ self %tmp.39 393 34 38 ];
-        symbol [ mVspeedArr %tmp.40 393 39 49 ];
-        %tmp.40 = getv %tmp.39 :mVspeedArr;
-        symbol [ slice %tmp.41 393 50 55 ];
-        %tmp.41 = getv function %tmp.40 :slice;
-        %tmp.42 = 1;
-        %tmp.43 = null;
-        %tmp.44 = invoke %tmp.40 %tmp.41(%tmp.42, %tmp.43);
-        %tmp.45 = as %tmp.44 Array;
-        symbol [ Array %tmp.45 393 68 73 ];
+        %tmp.41 = self;
+        symbol [ self %tmp.41 393 34 38 ];
+        symbol [ mVspeedArr %tmp.42 393 39 49 ];
+        %tmp.42 = getv %tmp.41 :mVspeedArr;
+        symbol [ slice %tmp.43 393 50 55 ];
+        %tmp.43 = getv function %tmp.42 :slice;
+        %tmp.44 = 1;
+        %tmp.45 = null;
+        %tmp.46 = invoke %tmp.42 %tmp.43(%tmp.44, %tmp.45);
+        %tmp.47 = as %tmp.46 Array;
+        symbol [ Array %tmp.47 393 68 73 ];
         symbol [ mVspeedArr ? 393 21 31 ];
-        putv self :mVspeedArr %tmp.45;
+        putv self :mVspeedArr %tmp.47;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_52_394_12_stop:
         goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_end;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_392_12_394_12_if_end:
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 396 12 ]
-        symbol [ mVspeedArr %tmp.47 396 12 22 ];
-        %tmp.47 = getv ? :mVspeedArr;
-        symbol [ sort %tmp.48 396 23 27 ];
-        %tmp.48 = getv function %tmp.47 :sort;
-        %tmp.49 = null;
-        invoke %tmp.47 %tmp.48(%tmp.49);
+        symbol [ mVspeedArr %tmp.49 396 12 22 ];
+        %tmp.49 = getv ? :mVspeedArr;
+        symbol [ sort %tmp.50 396 23 27 ];
+        %tmp.50 = getv function %tmp.49 :sort;
+        %tmp.51 = null;
+        invoke %tmp.49 %tmp.50(%tmp.51);
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 397 12 ]
-        symbol [ mVspeedArr %tmp.51 397 29 39 ];
-        %tmp.51 = getv ? :mVspeedArr;
-        symbol [ Math %tmp.53 397 40 44 ];
-        %tmp.53 = getv ? :Math;
-        symbol [ floor %tmp.54 397 45 50 ];
-        %tmp.54 = getv function %tmp.53 :floor;
-        symbol [ mVspeedArr %tmp.56 397 51 61 ];
-        %tmp.56 = getv ? :mVspeedArr;
-        symbol [ size %tmp.57 397 62 66 ];
-        %tmp.57 = getv function %tmp.56 :size;
-        %tmp.58 = invoke %tmp.56 %tmp.57();
-        %tmp.59 = 2;
-        %tmp.60 = div %tmp.58 %tmp.59;
-        %tmp.61 = invoke %tmp.53 %tmp.54(%tmp.60);
-        %tmp.62 = as %tmp.61 Number;
-        symbol [ Number %tmp.62 397 75 81 ];
-        %tmp.63 = agetv %tmp.51 %tmp.62;
-        lputv %smoothedVspeed.2 %tmp.63;
+        symbol [ mVspeedArr %tmp.53 397 29 39 ];
+        %tmp.53 = getv ? :mVspeedArr;
+        symbol [ Math %tmp.55 397 40 44 ];
+        %tmp.55 = getv ? :Math;
+        symbol [ floor %tmp.56 397 45 50 ];
+        %tmp.56 = getv function %tmp.55 :floor;
+        symbol [ mVspeedArr %tmp.58 397 51 61 ];
+        %tmp.58 = getv ? :mVspeedArr;
+        symbol [ size %tmp.59 397 62 66 ];
+        %tmp.59 = getv function %tmp.58 :size;
+        %tmp.60 = invoke %tmp.58 %tmp.59();
+        %tmp.61 = 2;
+        %tmp.62 = div %tmp.60 %tmp.61;
+        %tmp.63 = invoke %tmp.55 %tmp.56(%tmp.62);
+        %tmp.64 = as %tmp.63 Number;
+        symbol [ Number %tmp.64 397 75 81 ];
+        %tmp.65 = agetv %tmp.53 %tmp.64;
+        lputv %smoothedVspeed.2 %tmp.65;
         symbol [ smoothedVspeed %smoothedVspeed.2 397 12 26 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 399 12 ]
-        %tmp.64 = lgetv %smoothedVspeed.2;
-        symbol [ smoothedVspeed %tmp.64 399 20 34 ];
-        symbol [ mLastVspeed %tmp.66 399 35 46 ];
-        %tmp.66 = getv ? :mLastVspeed;
-        %tmp.67 = add %tmp.64 %tmp.66;
-        %tmp.68 = 2.0;
-        %tmp.69 = as %tmp.68 Float;
-        symbol [ Float %tmp.69 399 55 60 ];
-        %tmp.70 = div %tmp.67 %tmp.69;
-        lputv %mean.4 %tmp.70;
+        %tmp.66 = lgetv %smoothedVspeed.2;
+        symbol [ smoothedVspeed %tmp.66 399 20 34 ];
+        symbol [ mLastVspeed %tmp.68 399 35 46 ];
+        %tmp.68 = getv ? :mLastVspeed;
+        %tmp.69 = add %tmp.66 %tmp.68;
+        %tmp.70 = 2.0;
+        %tmp.71 = as %tmp.70 Float;
+        symbol [ Float %tmp.71 399 55 60 ];
+        %tmp.72 = div %tmp.69 %tmp.71;
+        lputv %mean.4 %tmp.72;
         symbol [ mean %mean.4 399 12 16 ];
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 401 12 ]
-        %tmp.71 = lgetv %currAlt;
-        symbol [ currAlt %tmp.71 401 23 30 ];
+        %tmp.73 = lgetv %currAlt;
+        symbol [ currAlt %tmp.73 401 23 30 ];
         symbol [ mLastAlt ? 401 12 20 ];
-        putv self :mLastAlt %tmp.71;
+        putv self :mLastAlt %tmp.73;
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 402 12 ]
-        %tmp.72 = lgetv %currTime.3;
-        symbol [ currTime %tmp.72 402 24 32 ];
+        %tmp.74 = lgetv %currTime.3;
+        symbol [ currTime %tmp.74 402 24 32 ];
         symbol [ mLastTime ? 402 12 21 ];
-        putv self :mLastTime %tmp.72;
+        putv self :mLastTime %tmp.74;
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 403 12 ]
-        %tmp.73 = lgetv %smoothedVspeed.2;
-        symbol [ smoothedVspeed %tmp.73 403 26 40 ];
+        %tmp.75 = lgetv %smoothedVspeed.2;
+        symbol [ smoothedVspeed %tmp.75 403 26 40 ];
         symbol [ mLastVspeed ? 403 12 23 ];
-        putv self :mLastVspeed %tmp.73;
+        putv self :mLastVspeed %tmp.75;
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 405 12 ]
-        %tmp.74 = lgetv %mean.4;
-        symbol [ mean %tmp.74 405 19 23 ];
+        %tmp.76 = lgetv %mean.4;
+        symbol [ mean %tmp.76 405 19 23 ];
         jsr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
-        ret %tmp.74;
+        ret %tmp.76;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_11_406_8_stop:
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_endTry:
         jsr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
         goto @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_end;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_catch:
-        %tmp.75 = exception;
-        push %tmp.75;
+        %tmp.77 = exception;
+        push %tmp.77;
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 406 9 ]
         [ "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_catch" "C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_9_409_8_end" ]
         %ex.5 = local;
         symbol [ ex %ex.5 406 15 17 ];
-        %tmp.76 = dup %tmp.75;
-        lputv %ex.5 %tmp.76;
+        %tmp.78 = dup %tmp.77;
+        lputv %ex.5 %tmp.78;
         symbol [ ex %ex.5 406 15 17 ];
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_18_409_8_start:
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 407 12 ]
-        symbol [ System %tmp.78 407 12 18 ];
-        %tmp.78 = getv ? :System;
-        symbol [ println %tmp.79 407 19 26 ];
-        %tmp.79 = getv function %tmp.78 :println;
-        %tmp.80 = "ERROR -- SkimoView.getVspeed -- ";
-        %tmp.81 = lgetv %ex.5;
-        symbol [ ex %tmp.81 407 64 66 ];
-        symbol [ getErrorMessage %tmp.82 407 67 82 ];
-        %tmp.82 = getv function %tmp.81 :getErrorMessage;
-        %tmp.83 = invoke %tmp.81 %tmp.82();
-        %tmp.84 = add %tmp.80 %tmp.83;
-        invoke %tmp.78 %tmp.79(%tmp.84);
+        symbol [ System %tmp.80 407 12 18 ];
+        %tmp.80 = getv ? :System;
+        symbol [ println %tmp.81 407 19 26 ];
+        %tmp.81 = getv function %tmp.80 :println;
+        %tmp.82 = "ERROR -- SkimoView.getVspeed -- ";
+        %tmp.83 = lgetv %ex.5;
+        symbol [ ex %tmp.83 407 64 66 ];
+        symbol [ getErrorMessage %tmp.84 407 67 82 ];
+        %tmp.84 = getv function %tmp.83 :getErrorMessage;
+        %tmp.85 = invoke %tmp.83 %tmp.84();
+        %tmp.86 = add %tmp.82 %tmp.85;
+        invoke %tmp.80 %tmp.81(%tmp.86);
 [ "C:\Users\andre\Documents\@PROGRAMMI\GARMIN\Campi dati\Skimo\source\SkimoView.mc" 408 12 ]
         pop;
-        %tmp.85 = 0;
+        %tmp.87 = 0;
         jsr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
-        ret %tmp.85;
+        ret %tmp.87;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_18_409_8_stop:
         jsr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
         pop;
@@ -2562,7 +2565,7 @@ C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_9_409_8_end:
         try @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_catch @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_9_409_8_end @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_406_9_409_8_end @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
         jsr @C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally;
-        throw %tmp.75;
+        throw %tmp.77;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_finally:
         jsrret;
 C__Users_andre_Documents__PROGRAMMI_GARMIN_Campi_dati_Skimo_source_SkimoView_mc_379_8_409_8_end:

@@ -2,6 +2,7 @@ import Toybox.Application;
 import Toybox.Graphics;
 import Toybox.WatchUi;
 import Toybox.Lang;
+import Toybox.System;
 
 class Layout extends WatchUi.Drawable {
 
@@ -31,8 +32,8 @@ class Layout extends WatchUi.Drawable {
 
         dc.setColor(mColor, Graphics.COLOR_TRANSPARENT);
         dc.setPenWidth(mThickness);
-        dc.drawLine(0, mY1, 260, mY1);
-        dc.drawLine(0, mY2, 260, mY2);
+        dc.drawLine(0, mY1, System.getDeviceSettings().screenWidth, mY1);
+        dc.drawLine(0, mY2, System.getDeviceSettings().screenWidth, mY2);
         dc.drawLine(mX1, mY1, mX1, mY2);
     }
 

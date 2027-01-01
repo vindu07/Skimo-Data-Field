@@ -381,7 +381,7 @@ class SkimoView extends WatchUi.DataField {
                 return null;
             }
             var currVspeed, smoothedVspeed;
-            var currTime = System.getTimer(); // millisec
+            var currTime = System.getTimer().toFloat(); // millisec
             var mean = 0;
 
             currVspeed = ((currAlt as Float) - (mLastAlt as Float))/((currTime as Float) - (mLastTime as Float)); // vspeed in m/millisecond
