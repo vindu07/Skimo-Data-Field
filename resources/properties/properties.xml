@@ -1,6 +1,6 @@
 <properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
    
-    <property type="string" id="appVersion">1.0.0</property>   
+    <property type="string" id="appVersion">1.1.0</property>   
 
     <property type="number" id="layout-color">0xAAAAAA</property>
     <property type="number" id="timer-color">0x00AAFF</property>
